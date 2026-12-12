@@ -1,0 +1,23 @@
+process,myr,kind,mechanism,in_1_to_500
+Circular revolution,216.07793675933237,cycle,M01,True
+Radial epicycle,158.4651598528316,cycle,M01,True
+Vertical oscillation,82.70256526472276,cycle,M01,True
+Plane passage spacing,41.35128263236138,cycle,M01,True
+"Bar, m=2, speed 38",321.0708483723887,beat,M02,True
+"Bar, m=2, speed 40",265.5579684962383,beat,M02,True
+"Bar, m=2, speed 42",226.41159413256213,beat,M02,True
+"Arms, m=4, speed 18",147.22291288633755,beat,M02,True
+"Arms, m=4, speed 20",182.14062392537383,beat,M02,True
+"Arms, m=4, speed 28.2",6604.2629573777085,beat,M02,False
+"Comet, 10,000 au",1.0,cycle,M04,True
+"Aphelion to perihelion, 10,000 au",0.5,delay,M04,False
+"Comet, 20,000 au",2.82842712474619,cycle,M04,True
+"Aphelion to perihelion, 20,000 au",1.414213562373095,delay,M04,True
+"Comet, 50,000 au",11.180339887498949,cycle,M04,True
+"Aphelion to perihelion, 50,000 au",5.5901699437494745,delay,M04,True
+"Comet, 100,000 au",31.622776601683793,cycle,M04,True
+"Aphelion to perihelion, 100,000 au",15.811388300841896,delay,M04,True
+Inclination envelope,1.2,reported,M06,True
+Eccentricity envelope,2.4,reported,M06,True
+Example gas cloud,1.3037229622410522,duration,M09,True
+"Flyby, one impact parameter",0.02444480554201973,duration,M05,False

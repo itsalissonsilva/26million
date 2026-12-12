@@ -1,0 +1,6 @@
+{
+  "seed": 260008, "orbits": "configs/0008-galactic-orbits.json",
+  "bar": {"speed": 40, "angle_deg": 25, "epsilon": 0.01, "vc": 234, "R0": 8.23},
+  "spacing_myr": 1, "probe_myr": 26.5, "period_bounds": [10,250], "nfft": 16384,
+  "separation_au": 50000
+}

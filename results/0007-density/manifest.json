@@ -1,0 +1,24 @@
+{
+  "command": "python -m experiments.0007-density.run",
+  "commit": "a487d8e45ad850762774e49496772aa369c453bb",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 11.872,
+  "finished_utc": "2026-12-12T14:53:08.876688+00:00",
+  "input_and_code_sha256": {
+    "configs/0007-density.json": "4372a6611508420406c95d1b51f44bcebc0357e2a7079483ba2a3f2c58ba1787",
+    "experiments/0007-density/run.py": "3a78fa50149493dad98433762d0c65a694d2f96b11d285f0f79ceed25acec89f",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": null
+}
