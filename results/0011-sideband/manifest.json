@@ -1,0 +1,34 @@
+{
+  "command": "python -m experiments.0011-sideband.run",
+  "commit": "b2cc078d66ad7f27bb3d1808ebd36e258fd941eb",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 54.373,
+  "finished_utc": "2026-12-12T16:09:47.552559+00:00",
+  "input_and_code_sha256": {
+    "configs/0008-galactic-orbits.json": "272e659bf3f8292356ec3ce5d5e734ab3a8696f4b5011571a33665c3df25eb66",
+    "configs/0011-sideband.json": "c99c1015ad8c81b935cd50925fe41f7fc1b3052826e73e74989efdaa7c6acd2a",
+    "data/processed/galactic/Cautun20.json": "18a973def3044071608064a9ee4cc396a19474e9f63b3f60640d75adf4e3f2d7",
+    "data/processed/galactic/Cautun20.npz": "8e9a60c04b395d61323563fdd013338afe3d5568aee018c8e20df39d999ea956",
+    "data/processed/galactic/MWPotential2014.json": "fb31a82f67d4cb721fea3e01a6b249178070a2c76f0e19d8e29cdb1928f272e3",
+    "data/processed/galactic/MWPotential2014.npz": "96efc30c10527ab75498b6ada23884f0f2b3f272e252b7325b768caedc118b11",
+    "data/processed/galactic/McMillan17.json": "a1f7e1838929a48ac1207014f6339554816cd43963b77a7d47534ce2d8a716e0",
+    "data/processed/galactic/McMillan17.npz": "2dceb625a6a1aa70ad76c5dc0987599b546b1f093b9099e9f31760c67af7aacf",
+    "experiments/0011-sideband/run.py": "b8aa053502e81a93b59b60bb159af3b08e1382d6a1e0446893cf7bde71a0bef7",
+    "results/0008-galactic-orbits/trajectories.csv": "0349805ab6ba68c6e7224a304c4dac6e61abec49a34f54c3aa515ff296ec2d81",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/tides.py": "0c0b633d24bffd6feb53381723bdd6c0cc82687fa37bb1df06a4d71265d3259a"
+  },
+  "python": "3.14.3",
+  "seed": null
+}

@@ -1,0 +1,5 @@
+{
+  "seed": null, "L_pc": [100,200,300,400,600], "A_over_L": [0.02,0.05,0.10,0.25,0.5,1],
+  "orbits": "configs/0008-galactic-orbits.json", "duration_myr": 4000,
+  "benchmark": "results/0011-sideband/diagnostics.csv"
+}
