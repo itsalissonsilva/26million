@@ -1,0 +1,32 @@
+{
+  "ics_ages": 102,
+  "ics_internal_gaps_or_overlaps": 1,
+  "mb_events": 25,
+  "pbdb_collections": 34072,
+  "pbdb_genus_labels": 2966,
+  "pbdb_intervals": 171,
+  "pbdb_missing_genus": 4917,
+  "pbdb_occurrences": 181440,
+  "pbdb_older_than_260_bound": 7,
+  "pbdb_reference_rows": 4389,
+  "pbdb_referenced_ids": 4389,
+  "pbdb_span_myr_quantiles": {
+    "median": 4.384,
+    "q25": 2.5683000000000002,
+    "q75": 6.599999999999998
+  },
+  "pbdb_subset_sha256": "e8cf25c6c5c78adfd33565e9211235a229b50f5f37d90d2c3192068d95f5c103",
+  "pbdb_unmatched_references": 0,
+  "rs_events": 12,
+  "sep_code_rows": 302,
+  "sep_genus_labels": 35651,
+  "sep_harmonized_rows": 35826,
+  "sep_ranges_to_zero": 5233,
+  "sep_raw_missing_LOS": 5233,
+  "sep_raw_rows": 35826,
+  "sep_raw_taxonomy_matches_in_order": true,
+  "sep_unmatched_stage_labels": [
+    "Ediacaran",
+    "Late Pleistocene"
+  ]
+}

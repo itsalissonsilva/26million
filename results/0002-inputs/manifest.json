@@ -1,0 +1,36 @@
+{
+  "command": "python -m experiments.0002-inputs.run",
+  "commit": "38918a512fee20cc3dc5bf01ca75b4228caab054",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "rdata": "1.0.0",
+    "rdflib": "7.5.0",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 80.167,
+  "finished_utc": "2026-12-12T14:08:54.548527+00:00",
+  "input_and_code_sha256": {
+    "configs/0002-inputs.json": "803c881987dd92b1eb88048c0df9f2b0ffdddbce87cde677502e841e194f17b5",
+    "configs/0002-sources.json": "02db75bdc89b8a42bc0a026a833b406484855c9d15237d1f71e28892ba2699da",
+    "data/manifests/downloads.json": "c1679de17dd9cc05eccfe70cdcd2d8b952561ae7be073f540499484c58287ff4",
+    "data/manifests/events.json": "d46b8795c3f97d628c0e1b429d567c0b748f00da7fd85096d66c0e15876771e8",
+    "data/processed/mb2014-events.csv": "b9f436804041e7f3c204630a84112e65d81f054d2a7a49b04b5b39c08408abcf",
+    "data/processed/rs1984-events.csv": "49ae53a2dfa6d99ddd50cb2832799043fbbf09b91a48f46cbd34cb4832c441cd",
+    "data/raw/chart-2026-06.pdf": "1909daecaf1fc15a8f9d432ea3af4f65f4dc9126a4a6a6b09a030aa71bb67ddc",
+    "data/raw/chart.ttl": "49fce7c76c968530c96f656f3aafd8b01774b740ab794d812f8d1f0a4b6b00df",
+    "data/raw/interval_table.csv": "2a3feebcd84708c3b34eed36ae17ff295fc2b9f4c487c93a15f676d397c96efc",
+    "data/raw/pbdb-bivalvia.csv": "b3a20260d51d06fa71ab8a87dde3922e63fabc194f09abd174148e40076c10ae",
+    "data/raw/pbdb-intervals.csv": "460a52f5d5bcf9ec98334a0c1c7a9cf40d5eaf23e12ac19a158075cdfbcedbbc",
+    "data/raw/pbdb-references.csv": "4794e277d898263689ce5b02009011be39ce4c322d6c70002ec6f29d0add9933",
+    "data/raw/sepkoski.rda": "a07363ff51342a86f1c70ac609deb739868330f5897a08f482c52c548bec4e19",
+    "data/raw/sepkoski_raw.rda": "ecc210719534acaed6f6dd60660f9a700365a94d3da82c60bbe8ebe0e107bf21",
+    "experiments/0002-inputs/run.py": "5206aee61db47cbfaf5137f406cae3a79fd4c98d625e7489fcc499d03b0fda28",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": null
+}
