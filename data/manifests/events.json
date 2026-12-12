@@ -1,0 +1,24 @@
+{
+  "RS1984-T2": {
+    "file": "data/processed/rs1984-events.csv",
+    "sha256": "49ae53a2dfa6d99ddd50cb2832799043fbbf09b91a48f46cbd34cb4832c441cd",
+    "rows": 12,
+    "doi": "10.1073/pnas.81.3.801",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC344925/",
+    "text_source": "https://is.muni.cz/el/sci/jaro2009/Bi6340/um/7939711/Raup-Sepkoski1984_PNAS.pdf",
+    "location": "Table 2, p.804, observed and predicted ages, Harland and Odin",
+    "access_date_utc": "2026-12-12",
+    "method": "Manual numeric transcription from indexed article text. No age uncertainty distribution supplied."
+  },
+  "MB2014-T1": {
+    "file": "data/processed/mb2014-events.csv",
+    "sha256": "b9f436804041e7f3c204630a84112e65d81f054d2a7a49b04b5b39c08408abcf",
+    "rows": 25,
+    "doi": "10.1666/13047",
+    "url": "https://arxiv.org/pdf/1310.4712",
+    "pdf_sha256": "8d30059dc631ed85baccc7f6a7ee72981f2204328ccfb6f904ddddb5fa881c6b",
+    "location": "Author manuscript p.21, Table 1, all rows",
+    "access_date_utc": "2026-12-12",
+    "method": "Manual numeric transcription checked against PDF. GTS2012 as assigned by authors. Date precision is display precision."
+  }
+}

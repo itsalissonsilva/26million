@@ -1,0 +1,13 @@
+{
+  "input": "data/processed/mb2014-events.csv",
+  "period_myr": 27.16,
+  "phase_ma": 9.5,
+  "half_width_myr": 3,
+  "reported_coverage": 0.222,
+  "post_cambrian_window_ma": [0, 470],
+  "full_window_ma": [0, 541],
+  "seed": 270014,
+  "simulations": 30000,
+  "look_elsewhere_grid_myr": {"min": 12, "max": 60, "step": 1},
+  "batch_size": 500
+}

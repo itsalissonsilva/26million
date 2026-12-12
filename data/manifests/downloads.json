@@ -1,0 +1,50 @@
+{
+  "chart-2026-06.pdf": {
+    "acquired_utc": "2026-12-12T13:48:30.121423+00:00",
+    "bytes": 698578,
+    "sha256": "1909daecaf1fc15a8f9d432ea3af4f65f4dc9126a4a6a6b09a030aa71bb67ddc",
+    "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf"
+  },
+  "chart.ttl": {
+    "acquired_utc": "2026-12-12T13:48:29.477904+00:00",
+    "bytes": 646118,
+    "sha256": "49fce7c76c968530c96f656f3aafd8b01774b740ab794d812f8d1f0a4b6b00df",
+    "url": "https://raw.githubusercontent.com/i-c-stratigraphy/chart/6c565a046be6b2e8e9a9a7c59251e8c4991bd1af/chart.ttl"
+  },
+  "interval_table.csv": {
+    "acquired_utc": "2026-12-12T13:48:28.888129+00:00",
+    "bytes": 11582,
+    "sha256": "2a3feebcd84708c3b34eed36ae17ff295fc2b9f4c487c93a15f676d397c96efc",
+    "url": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data-raw/interval_table.csv"
+  },
+  "pbdb-bivalvia.csv": {
+    "acquired_utc": "2026-12-12T13:49:01.796713+00:00",
+    "bytes": 38472071,
+    "sha256": "b3a20260d51d06fa71ab8a87dde3922e63fabc194f09abd174148e40076c10ae",
+    "url": "https://paleobiodb.org/data1.2/occs/list.csv?base_name=Bivalvia&envtype=marine&max_ma=260&min_ma=0&show=genus,env,refattr&vocab=pbdb"
+  },
+  "pbdb-intervals.csv": {
+    "acquired_utc": "2026-12-12T13:48:32.094824+00:00",
+    "bytes": 13505,
+    "sha256": "460a52f5d5bcf9ec98334a0c1c7a9cf40d5eaf23e12ac19a158075cdfbcedbbc",
+    "url": "https://paleobiodb.org/data1.2/intervals/list.csv?scale=1"
+  },
+  "pbdb-references.csv": {
+    "acquired_utc": "2026-12-12T13:49:06.350541+00:00",
+    "bytes": 1323492,
+    "sha256": "4794e277d898263689ce5b02009011be39ce4c322d6c70002ec6f29d0add9933",
+    "url": "https://paleobiodb.org/data1.2/occs/refs.csv?base_name=Bivalvia&envtype=marine&max_ma=260&min_ma=0&vocab=pbdb"
+  },
+  "sepkoski.rda": {
+    "acquired_utc": "2026-12-12T13:48:27.775976+00:00",
+    "bytes": 294722,
+    "sha256": "a07363ff51342a86f1c70ac609deb739868330f5897a08f482c52c548bec4e19",
+    "url": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data/sepkoski.rda"
+  },
+  "sepkoski_raw.rda": {
+    "acquired_utc": "2026-12-12T13:48:27.027232+00:00",
+    "bytes": 290628,
+    "sha256": "ecc210719534acaed6f6dd60660f9a700365a94d3da82c60bbe8ebe0e107bf21",
+    "url": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data/sepkoski_raw.rda"
+  }
+}

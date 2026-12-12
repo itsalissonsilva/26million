@@ -1,0 +1,14 @@
+{
+  "input": "data/processed/rs1984-events.csv",
+  "grid_myr": {"min": 12, "max": 60, "step": 1},
+  "target_myr": 26,
+  "reported_fit": {
+    "harland": {"phase_ma": 13.0, "sd_myr": 3.85},
+    "odin": {"phase_ma": 9.4, "sd_myr": 5.65}
+  },
+  "window_ma": {"harland": [11.3, 253], "odin": null},
+  "minimum_gap_myr": 6.2,
+  "seed": 260001,
+  "simulations": 30000,
+  "batch_size": 1000
+}

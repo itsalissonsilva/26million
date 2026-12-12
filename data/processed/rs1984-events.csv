@@ -1,0 +1,13 @@
+event_id,source_id,event_type,interval_as_published,harland_age_ma,odin_age_ma,harland_predicted_ma,odin_predicted_ma,age_basis
+rs84-01,RS1984-T2,marine_family_extinction_peak,Middle Miocene,11.3,11,13,9.4,stage_end_proxy
+rs84-02,RS1984-T2,marine_family_extinction_peak,Late Eocene,38,34,39,35.4,stage_end_proxy
+rs84-03,RS1984-T2,marine_family_extinction_peak,Maestrichtian,65,65,65,61.4,stage_end_proxy
+rs84-04,RS1984-T2,marine_family_extinction_peak,Cenomanian,91,91,91,87.4,stage_end_proxy
+rs84-05,RS1984-T2,marine_family_extinction_peak,Hauterivian,125,114,117,113.4,stage_end_proxy
+rs84-06,RS1984-T2,marine_family_extinction_peak,Tithonian,144,130,143,139.4,stage_end_proxy
+rs84-07,RS1984-T2,marine_family_extinction_peak,Callovian,163,150,169,139.4,stage_end_proxy
+rs84-08,RS1984-T2,marine_family_extinction_peak,Bajocian,175,170,169,165.4,stage_end_proxy
+rs84-09,RS1984-T2,marine_family_extinction_peak,Pliensbachian,194,189,195,191.4,stage_end_proxy
+rs84-10,RS1984-T2,marine_family_extinction_peak,Norian,219,209,221,217.4,stage_end_proxy
+rs84-11,RS1984-T2,marine_family_extinction_peak,Olenekian,243,239,247,243.4,stage_end_proxy
+rs84-12,RS1984-T2,marine_family_extinction_peak,Dzhulfian,248,245,247,243.4,stage_end_proxy

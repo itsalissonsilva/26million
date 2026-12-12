@@ -1,0 +1,10 @@
+{
+  "sepkoski_raw.rda": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data/sepkoski_raw.rda",
+  "sepkoski.rda": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data/sepkoski.rda",
+  "interval_table.csv": "https://raw.githubusercontent.com/palaeoverse/sepkoski/3d0c62507eded469e84bd27ef64877e5e314153c/data-raw/interval_table.csv",
+  "chart.ttl": "https://raw.githubusercontent.com/i-c-stratigraphy/chart/6c565a046be6b2e8e9a9a7c59251e8c4991bd1af/chart.ttl",
+  "chart-2026-06.pdf": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+  "pbdb-intervals.csv": "https://paleobiodb.org/data1.2/intervals/list.csv?scale=1",
+  "pbdb-bivalvia.csv": "https://paleobiodb.org/data1.2/occs/list.csv?base_name=Bivalvia&envtype=marine&max_ma=260&min_ma=0&show=genus,env,refattr&vocab=pbdb",
+  "pbdb-references.csv": "https://paleobiodb.org/data1.2/occs/refs.csv?base_name=Bivalvia&envtype=marine&max_ma=260&min_ma=0&vocab=pbdb"
+}
