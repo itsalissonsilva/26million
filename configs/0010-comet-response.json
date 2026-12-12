@@ -1,0 +1,6 @@
+{
+  "seed": null, "a_au": [10000,20000,50000,75000,100000], "q_au": 35,
+  "periods_myr": [26,26.5,27,40,50,150], "reference_gap_myr": 41.35128263236138,
+  "nodes": 128, "direct_a_au": [10000,20000,50000], "modulation": 0.10,
+  "reference": "results/0006-timescales/metrics.json"
+}

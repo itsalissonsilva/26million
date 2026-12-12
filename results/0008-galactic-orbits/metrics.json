@@ -1,0 +1,41 @@
+{
+  "Cautun20": {
+    "coarser_grid_max_500_myr": 2.1864407926841523e-05,
+    "energy_change_over_vc2": 2.2912911111900204e-06,
+    "fractional_Lz_change": 1.4988010832439613e-14,
+    "half_step_max_500_myr": 0.00047250068854509664,
+    "persistent_candidates": 0,
+    "relative_R_z_force_errors": [
+      1.8948275156643836e-09,
+      2.902156414535063e-07
+    ]
+  },
+  "MWPotential2014": {
+    "coarser_grid_max_500_myr": 1.623036126829902e-06,
+    "energy_change_over_vc2": 2.5885674751460636e-06,
+    "fractional_Lz_change": 1.765254609153999e-14,
+    "half_step_max_500_myr": 0.0005820938312695034,
+    "persistent_candidates": 0,
+    "relative_R_z_force_errors": [
+      1.2770414580618071e-11,
+      6.563592723010919e-08
+    ]
+  },
+  "McMillan17": {
+    "coarser_grid_max_500_myr": 1.0032989166575135e-05,
+    "energy_change_over_vc2": 2.109034951559985e-06,
+    "fractional_Lz_change": 2.0761170560490427e-14,
+    "half_step_max_500_myr": 0.000563901363250352,
+    "persistent_candidates": 0,
+    "relative_R_z_force_errors": [
+      6.37643508277692e-11,
+      2.7696822428351335e-07
+    ]
+  },
+  "Smooth": {
+    "energy_change_over_vc2": 2.4922174005147102e-06,
+    "fractional_Lz_change": 2.020605904817785e-14,
+    "half_step_max_500_myr": 0.0006017268291316213,
+    "persistent_candidates": 0
+  }
+}
