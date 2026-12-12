@@ -8,6 +8,7 @@
   },
   "window_ma": {"harland": [11.3, 253], "odin": null},
   "minimum_gap_myr": 6.2,
+  "alternative_gap_myr": 4,
   "seed": 260001,
   "simulations": 30000,
   "batch_size": 1000
