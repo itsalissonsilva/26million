@@ -1,0 +1,27 @@
+{
+  "command": "python -m experiments.0010-comet-response.run",
+  "commit": "63d705730093c3746f069ff8225c268b35b7719f",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 10.203,
+  "finished_utc": "2026-12-12T16:07:04.066751+00:00",
+  "input_and_code_sha256": {
+    "configs/0010-comet-response.json": "d37ad5731eb6fb8b68f052e5996946b16e32296a0ba15464f1abe41a2d730270",
+    "experiments/0010-comet-response/run.py": "e0af11d0242c6802611bf484bf896c01ad42d52abae78a28820be0b14703ba21",
+    "results/0006-timescales/metrics.json": "c35cea7bbc12a6e0363e0a5cc8f6dad33aae29fcc439b2461808db50b49581ce",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/tides.py": "0c0b633d24bffd6feb53381723bdd6c0cc82687fa37bb1df06a4d71265d3259a"
+  },
+  "python": "3.14.3",
+  "seed": null
+}

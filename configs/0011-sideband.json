@@ -1,0 +1,6 @@
+{
+  "seed": null, "orbits": "configs/0008-galactic-orbits.json",
+  "ensemble": "results/0008-galactic-orbits/trajectories.csv",
+  "length_myr": 4000, "spacing_myr": 1, "padding": 131072,
+  "vertical_multiple": 4, "orders": [-1,0,1]
+}
