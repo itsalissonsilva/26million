@@ -16,7 +16,7 @@ def test_shared_shift_preserves_order_and_endpoints():
 
 
 def test_selection_and_search():
-    selected = cal.peaks(np.array([[3., 2, 3, 2, 4], [1., 2, 2, 1, 0]]))
+    selected = cal.peaks(np.array([[3, 2, 3, 2, 4], [1, 2, 2, 1, 0]]))
     assert selected.tolist() == [[True, False, True, False, True], [False] * 5]
     ages = (4 + np.arange(10) * 26)[None, :]
     top, winner = cal.scan(ages, np.array([23, 26, 30]), 5)

@@ -18,7 +18,7 @@ def shared_warp(ages, lo, hi, shift):
 
 
 def peaks(magnitudes):
-    padded = np.pad(magnitudes, ((0, 0), (1, 1)), constant_values=-np.inf)
+    padded = np.pad(np.asarray(magnitudes, dtype=float), ((0, 0), (1, 1)), constant_values=-np.inf)
     return (magnitudes > padded[:, :-2]) & (magnitudes > padded[:, 2:])
 
 
