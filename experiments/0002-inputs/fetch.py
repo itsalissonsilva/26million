@@ -1,5 +1,6 @@
 """Fetch public data once. Preserve each raw file and reject snapshot drift."""
 import argparse
+import gzip
 import hashlib
 import json
 import subprocess
@@ -8,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 RAW = Path("data/raw")
+SNAPSHOT = Path("data/snapshots/2026-12-12")
 MANIFEST = Path("data/manifests/downloads.json")
 
 
@@ -18,7 +20,10 @@ def fetch(name, url, records):
         raise ValueError(f"Use a new snapshot name for a new URL: {name}")
     with tempfile.TemporaryDirectory(dir=RAW) as directory:
         file = dest if dest.exists() else Path(directory) / name
-        if file != dest:
+        archive = SNAPSHOT / (name + ".gz")
+        if file != dest and archive.is_file():
+            file.write_bytes(gzip.decompress(archive.read_bytes()))
+        elif file != dest:
             subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
                             "--proto", "=https", "--retry", "2", "--max-time", "240",
                             "--output", str(file), url], check=True)

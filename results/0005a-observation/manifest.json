@@ -1,0 +1,29 @@
+{
+  "command": "python -m experiments.0005a-observation.run",
+  "commit": "2cdffc9721d2b145996dbd83df466a96caa0d7a8",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 15.66,
+  "finished_utc": "2026-12-12T14:17:34.497111+00:00",
+  "input_and_code_sha256": {
+    "configs/0005-ranges.json": "000edad5b696a87e3c6829312ae04a99d2a9546ea23b05b0ebe7dc321ca9a144",
+    "configs/0005a-observation.json": "b1074f2fa8ff137ebdf689f48f081fce4f90cc3f5ad7fdc0a5742f8a90ffd596",
+    "data/processed/ics-2026-06.csv": "0b134c79e3dd01025bfbb3b582e2466ffb546087e7140b60a773dd401eeec9c4",
+    "data/processed/pbdb-bivalvia-2026-12-12.csv.gz": "e8cf25c6c5c78adfd33565e9211235a229b50f5f37d90d2c3192068d95f5c103",
+    "data/raw/interval_table.csv": "2a3feebcd84708c3b34eed36ae17ff295fc2b9f4c487c93a15f676d397c96efc",
+    "experiments/0005a-observation/run.py": "fc07e8f83de2329de894c9e85dcee84b9d36ec4c6f709f18f4bb2b6d5743c00e",
+    "results/0005-ranges/intervals.csv": "dc1f5613fed3636d74321720f53c7f1b6387985850d0b8a5dc172ddbbf2e2574",
+    "results/0005-ranges/manifest.json": "91b4909fa250bc14f196d318df596b8eff84a3f49f43c034ee547a4a3ce74974",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": 260051
+}

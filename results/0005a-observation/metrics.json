@@ -1,0 +1,55 @@
+{
+  "adjacent": {
+    "eligible": 6338,
+    "fraction": 0.7674345219312085,
+    "hi": 0.7823469598790196,
+    "lo": 0.751109099615125,
+    "present": 4864
+  },
+  "adjacent_sampled": {
+    "eligible": 6107,
+    "fraction": 0.7964630751596529,
+    "hi": 0.8109544401642091,
+    "lo": 0.7810867834078566,
+    "present": 4864
+  },
+  "all_inclusive_endings": 17737.0,
+  "alternative": {
+    "aquitanian_collections": 87,
+    "changed_first": 32,
+    "changed_last": 8,
+    "extra_occurrences": 610,
+    "lost_names": 0,
+    "new_names": 8
+  },
+  "endings_without_single_code": 1078.0,
+  "interior": {
+    "eligible": 19009,
+    "fraction": 0.47530117312851805,
+    "hi": 0.4930491959619461,
+    "lo": 0.45693348401153083,
+    "present": 9035
+  },
+  "interior_sampled": {
+    "eligible": 18382,
+    "fraction": 0.4915134370579915,
+    "hi": 0.5097488023624681,
+    "lo": 0.47270930820868584,
+    "present": 9035
+  },
+  "stages_without_single_code": [
+    "Stage 3",
+    "Stage 4",
+    "Dapingian",
+    "Artinskian",
+    "Roadian",
+    "Changhsingian",
+    "Selandian",
+    "Serravallian",
+    "Calabrian",
+    "Chibanian",
+    "Greenlandian",
+    "Northgrippian",
+    "Meghalayan"
+  ]
+}
