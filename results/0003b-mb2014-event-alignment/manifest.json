@@ -1,0 +1,23 @@
+{
+  "command": "python -m experiments.0003b-mb2014-event-alignment.run",
+  "commit": "39290a51487fbec703edebcf93ec58aa4d196fe8",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 24.568,
+  "finished_utc": "2026-12-12T13:58:45.703643+00:00",
+  "input_and_code_sha256": {
+    "configs/0003b-mb2014-event-alignment.json": "7ed938b10eca7b6e585e557ded752453a683330c553da9a7be5c0f4a0ad764bc",
+    "data/manifests/events.json": "d46b8795c3f97d628c0e1b429d567c0b748f00da7fd85096d66c0e15876771e8",
+    "data/processed/mb2014-events.csv": "b9f436804041e7f3c204630a84112e65d81f054d2a7a49b04b5b39c08408abcf",
+    "experiments/0003b-mb2014-event-alignment/run.py": "524ae745be9fd501ada240867837bfa7a6abe369fa2966f459aab0e7aea5efac",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": 270014
+}

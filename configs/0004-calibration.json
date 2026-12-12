@@ -1,0 +1,17 @@
+{
+  "input": "data/processed/ics-2026-06.csv",
+  "window_ma": [
+    11.3,
+    253
+  ],
+  "n": 12,
+  "simulations": 10000,
+  "seed": 260004,
+  "batch_size": 250,
+  "frequency": [
+    0.01,
+    0.1,
+    0.0005
+  ],
+  "alpha": 0.05
+}

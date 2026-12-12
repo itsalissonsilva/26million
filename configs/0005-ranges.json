@@ -1,0 +1,9 @@
+{
+  "seed": null,
+  "ics": "data/processed/ics-2026-06.csv",
+  "max_ma": 260,
+  "raw": "data/raw/sepkoski_raw.rda",
+  "harmonized": "data/raw/sepkoski.rda",
+  "crosswalk": "data/raw/interval_table.csv",
+  "occurrences": "data/raw/pbdb-bivalvia.csv"
+}

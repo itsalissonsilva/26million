@@ -1,0 +1,23 @@
+{
+  "command": "python -m experiments.0003-historical-reproduction.run",
+  "commit": "39290a51487fbec703edebcf93ec58aa4d196fe8",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 21.364,
+  "finished_utc": "2026-12-12T13:58:41.800887+00:00",
+  "input_and_code_sha256": {
+    "configs/0003-historical-reproduction.json": "4301b66461e7edb75e58e94808d4ab63d2a2a7081adcda2c7f15b88a2a868d80",
+    "data/manifests/events.json": "d46b8795c3f97d628c0e1b429d567c0b748f00da7fd85096d66c0e15876771e8",
+    "data/processed/rs1984-events.csv": "49ae53a2dfa6d99ddd50cb2832799043fbbf09b91a48f46cbd34cb4832c441cd",
+    "experiments/0003-historical-reproduction/run.py": "1f1b8fa65709f8628284cff7a3ac12251fb33dd0611f9a44eb674314878f3a88",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": 260001
+}

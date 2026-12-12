@@ -1,0 +1,26 @@
+event_id,source_id,event_type,interval_as_published,age_ma,age_model_id,event_group,offset_myr,hit
+mb14-01,MB2014-T1,marine_genus_marked_interval,End-Maastrichtian,66.0,GTS2012-MB2014,big_five,2.179999999999998,True
+mb14-02,MB2014-T1,marine_genus_marked_interval,Rhaetian event,201.3,GTS2012-MB2014,big_five,1.6800000000000228,True
+mb14-03,MB2014-T1,marine_genus_marked_interval,Changhsingian event,252.2,GTS2012-MB2014,big_five,-1.7400000000000286,True
+mb14-04,MB2014-T1,marine_genus_marked_interval,Late Frasnian event,372.2,GTS2012-MB2014,big_five,9.61999999999997,False
+mb14-05,MB2014-T1,marine_genus_marked_interval,Late Hirnantian event,443.8,GTS2012-MB2014,big_five,-0.2600000000000069,True
+mb14-06,MB2014-T1,marine_genus_marked_interval,Katian/Hirnantian event,445.2,GTS2012-MB2014,big_five,1.1399999999999704,True
+mb14-07,MB2014-T1,marine_genus_marked_interval,Pliocene events,2.59,GTS2012-MB2014,other_mass_extinction,-6.91,False
+mb14-08,MB2014-T1,marine_genus_marked_interval,Late Eocene,33.9,GTS2012-MB2014,other_mass_extinction,-2.7600000000000033,True
+mb14-09,MB2014-T1,marine_genus_marked_interval,Late Cenomanian event,93.9,GTS2012-MB2014,other_mass_extinction,2.9200000000000035,True
+mb14-10,MB2014-T1,marine_genus_marked_interval,Late Tithonian,145.0,GTS2012-MB2014,other_mass_extinction,-0.2999999999999883,True
+mb14-11,MB2014-T1,marine_genus_marked_interval,Early Toarcian event,182.0,GTS2012-MB2014,other_mass_extinction,9.540000000000012,False
+mb14-12,MB2014-T1,marine_genus_marked_interval,Capitanian event,259.8,GTS2012-MB2014,other_mass_extinction,5.859999999999994,False
+mb14-13,MB2014-T1,marine_genus_marked_interval,Mid-Serpukhovian event,327.05,GTS2012-MB2014,other_mass_extinction,-8.370000000000006,False
+mb14-14,MB2014-T1,marine_genus_marked_interval,Late Famennian events,358.9,GTS2012-MB2014,other_mass_extinction,-3.6800000000000406,False
+mb14-15,MB2014-T1,marine_genus_marked_interval,Late Givetian events,382.7,GTS2012-MB2014,other_mass_extinction,-7.040000000000029,False
+mb14-16,MB2014-T1,marine_genus_marked_interval,Middle Miocene,11.63,GTS2012-MB2014,other_marked_interval,2.130000000000001,True
+mb14-17,MB2014-T1,marine_genus_marked_interval,Spathian,247.1,GTS2012-MB2014,other_marked_interval,-6.8399999999999945,False
+mb14-18,MB2014-T1,marine_genus_marked_interval,Late Moscovian,307.0,GTS2012-MB2014,other_marked_interval,-1.2600000000000176,True
+mb14-19,MB2014-T1,marine_genus_marked_interval,Mid-Caradocian,452.14,GTS2012-MB2014,other_marked_interval,8.079999999999968,False
+mb14-20,MB2014-T1,marine_genus_marked_interval,End-Sunwaptan event,486.0,GTS2012-MB2014,cambrian,-12.380000000000019,False
+mb14-21,MB2014-T1,marine_genus_marked_interval,End-Steptoan event,493.0,GTS2012-MB2014,cambrian,-5.3800000000000185,False
+mb14-22,MB2014-T1,marine_genus_marked_interval,End-Marjuman event,497.0,GTS2012-MB2014,cambrian,-1.3800000000000185,True
+mb14-23,MB2014-T1,marine_genus_marked_interval,End-Toyonian event,510.0,GTS2012-MB2014,cambrian,11.620000000000038,False
+mb14-24,MB2014-T1,marine_genus_marked_interval,End-Botomian event,513.0,GTS2012-MB2014,cambrian,-12.539999999999962,False
+mb14-25,MB2014-T1,marine_genus_marked_interval,End-Tommotian event,521.0,GTS2012-MB2014,cambrian,-4.539999999999962,False

@@ -1,0 +1,15 @@
+{
+  "input": "data/processed/rc2015-events.csv",
+  "sha256": "c2466dae4278fece6770dc62cc7200df8f3e526716cc7821ac59321fc166886b",
+  "source": "https://doi.org/10.1093/mnras/stv2088",
+  "access_date_utc": "2026-12-12",
+  "location": "Tables 1–2, pp. 3481 and 3483",
+  "seed": null,
+  "period_min_myr": 10,
+  "period_max_myr": 50,
+  "step_myr": 0.01,
+  "targets_myr": {
+    "impact": 25.8,
+    "marine_extinction": 27
+  }
+}

@@ -1,0 +1,48 @@
+event_id,source_id,event_type,label,age_ma,sigma_ma,selection
+rc15-c01,RC2015-T1,impact,Steinheim,15.1,1,included
+rc15-c02,RC2015-T1,impact,Ries,15.1,0.1,included
+rc15-c03,RC2015-T1,impact,Chesapeake Bay,35.3,0.1,included
+rc15-c04,RC2015-T1,impact,Popigai,35.7,0.2,included
+rc15-c05,RC2015-T1,impact,Mistastin,36.4,4,included
+rc15-c06,RC2015-T1,impact,Wanapitei,37.2,1.2,included
+rc15-c07,RC2015-T1,impact,Logoist,42.3,1.1,included
+rc15-c08,RC2015-T1,impact,Shunak,45,10,included
+rc15-c09,RC2015-T1,impact,Ragozinka,46,3,included
+rc15-c10,RC2015-T1,impact,Chiyli,46,7,included
+rc15-c11,RC2015-T1,impact,Kamensk,49.0,0.2,included
+rc15-c12,RC2015-T1,impact,Gusev,49.0,0.2,included
+rc15-c13,RC2015-T1,impact,Montagnais,50.5,0.76,included
+rc15-c14,RC2015-T1,impact,Marquez,58,2,included
+rc15-c15,RC2015-T1,impact,Chicxulub,64.98,0.05,included
+rc15-c16,RC2015-T1,impact,Boltysh,65.17,0.64,included
+rc15-c17,RC2015-T1,impact,Kara,70.3,2.2,included
+rc15-c18,RC2015-T1,impact,Manson,74.1,0.1,included
+rc15-c19,RC2015-T1,impact,Lappajärvi,76.2,0.29,included
+rc15-c20,RC2015-T1,impact,Wetumpka,81,1.5,included
+rc15-c21,RC2015-T1,impact,Dellen,89,2.7,included
+rc15-c22,RC2015-T1,impact,Steen River,91,7,included
+rc15-c23,RC2015-T1,impact,Deep Bay,99,4,included
+rc15-c24,RC2015-T1,impact,Carswell,115,10,included
+rc15-c25,RC2015-T1,impact,Rotmistrovka,120,10,included
+rc15-c26,RC2015-T1,impact,Mien,121,2.3,included
+rc15-c27,RC2015-T1,impact,Vargeao Dome,123,1.4,included
+rc15-c28,RC2015-T1,impact,Tookoonoka,128,5,included
+rc15-c29,RC2015-T1,impact,Mjolnir,142,2.6,included
+rc15-c30,RC2015-T1,impact,Gosses Bluff,142.5,0.8,included
+rc15-c31,RC2015-T1,impact,Morokweng,145,0.8,included
+rc15-c32,RC2015-T1,impact,Zapadnaya,165,5,included
+rc15-c33,RC2015-T1,impact,Puchezh-Katunki,167,3,included
+rc15-c34,RC2015-T1,impact,Obolon,169,7,included
+rc15-c35,RC2015-T1,impact,Rochechouart,201,2,included
+rc15-c36,RC2015-T1,impact,Manicouagan,214,1,included
+rc15-c37,RC2015-T1,impact,Araguainha,254.7,2.5,included
+rc15-e01,RC2015-T2,marine_extinction,Middle Miocene,11.6,,included
+rc15-e02,RC2015-T2,marine_extinction,Mid-Late Eocene,37.8,,included
+rc15-e03,RC2015-T2,marine_extinction,End Cretaceous,66,,included
+rc15-e04,RC2015-T2,marine_extinction,Cenomanian/Turonian,93.9,,included
+rc15-e05,RC2015-T2,marine_extinction,Aptian/Albian,113,,potential
+rc15-e06,RC2015-T2,marine_extinction,Jurassic/Cretaceous,145,,included
+rc15-e07,RC2015-T2,marine_extinction,Bajocian/Bathonian,168.3,,potential
+rc15-e08,RC2015-T2,marine_extinction,Pliensbachian/Toarcian,182.7,,included
+rc15-e09,RC2015-T2,marine_extinction,Triassic/Jurassic,201.3,,included
+rc15-e10,RC2015-T2,marine_extinction,End-Permian,252.2,,included

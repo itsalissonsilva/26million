@@ -1,0 +1,122 @@
+{
+  "harland": {
+    "max_R": 0.6812678163160062,
+    "max_R_period_myr": 26.0,
+    "min_fractional_sd_period_myr": 26.0,
+    "min_raw_sd_period_myr": 14.0,
+    "n": 12,
+    "printed_predictions_sd_myr": 3.848051454957431,
+    "reported_sd_myr": 3.85,
+    "target_R": 0.6812678163160062,
+    "target_R_phase_ma": 12.618794961728254,
+    "target_ls_phase_ma": 13.025,
+    "target_ls_sd_myr": 3.8480514549574303,
+    "within_0.01_myr": true
+  },
+  "harland_event_only_nulls": {
+    "alternative_gap": {
+      "global_R": {
+        "B": 30000,
+        "exceedances": 192,
+        "mc_95": [
+          0.005529030143560868,
+          0.00736851645418562
+        ],
+        "p_plus_one": 0.006433118896036798
+      },
+      "global_R_95th_percentile": 0.5971426919317698,
+      "local_R": {
+        "B": 30000,
+        "exceedances": 3,
+        "mc_95": [
+          2.062287888741253e-05,
+          0.0002922143461387342
+        ],
+        "p_plus_one": 0.0001333288890370321
+      },
+      "local_SD": {
+        "B": 30000,
+        "exceedances": 5,
+        "mc_95": [
+          5.411835661700136e-05,
+          0.0003889011777480815
+        ],
+        "p_plus_one": 0.00019999333355554815
+      }
+    },
+    "incompatible_gap_stress_only": {
+      "global_R": {
+        "B": 30000,
+        "exceedances": 196,
+        "mc_95": [
+          0.0056530570294406725,
+          0.007511106637297436
+        ],
+        "p_plus_one": 0.006566447785073831
+      },
+      "global_R_95th_percentile": 0.5869967747538993,
+      "local_R": {
+        "B": 30000,
+        "exceedances": 2,
+        "mc_95": [
+          8.073744842321436e-06,
+          0.00024080195276090588
+        ],
+        "p_plus_one": 9.999666677777408e-05
+      },
+      "local_SD": {
+        "B": 30000,
+        "exceedances": 2,
+        "mc_95": [
+          8.073744842321436e-06,
+          0.00024080195276090588
+        ],
+        "p_plus_one": 9.999666677777408e-05
+      }
+    },
+    "uniform": {
+      "global_R": {
+        "B": 30000,
+        "exceedances": 1852,
+        "mc_95": [
+          0.05903581164268987,
+          0.06451610066995325
+        ],
+        "p_plus_one": 0.06176460784640512
+      },
+      "global_R_95th_percentile": 0.6908920574250431,
+      "local_R": {
+        "B": 30000,
+        "exceedances": 80,
+        "mc_95": [
+          0.0021150498275051394,
+          0.0033178146929391888
+        ],
+        "p_plus_one": 0.0026999100029999
+      },
+      "local_SD": {
+        "B": 30000,
+        "exceedances": 89,
+        "mc_95": [
+          0.0023831337614433714,
+          0.0036494893168341138
+        ],
+        "p_plus_one": 0.0029999000033332224
+      }
+    }
+  },
+  "odin": {
+    "max_R": 0.5395538995433493,
+    "max_R_period_myr": 20.0,
+    "min_fractional_sd_period_myr": 19.0,
+    "min_raw_sd_period_myr": 12.0,
+    "n": 12,
+    "printed_predictions_sd_myr": 5.648142628467801,
+    "reported_sd_myr": 5.65,
+    "target_R": 0.41143335075294457,
+    "target_R_phase_ma": 9.783675479822584,
+    "target_ls_phase_ma": 9.416666666666666,
+    "target_ls_sd_myr": 5.648142628467803,
+    "within_0.01_myr": true
+  }
+}
