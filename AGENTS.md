@@ -2,11 +2,22 @@
 
 ## Mission
 
-Investigate the proposed 26–27 Myr periodicity in terrestrial extinction and determine whether it is statistically identifiable, reproducible, physically plausible and useful for explaining the geological record. Treat the name of the repository as a historical reference, not an assumption about the true period or even the existence of a cycle.
+Direction revised 2026-12-12 at the investigator's request. Astronomy, astrophysics and theoretical physics are primary. Determine whether natural astronomical dynamics generate coherent or intermittent forcing over 1–500 Myr, particularly tens of Myr. The 26–27 Myr band is a historical question. Its existence as an extinction cycle remains open. Results should retain scientific value if the geological hypothesis fails.
 
-This is an ongoing computational research project. Work incrementally, produce executable investigations and maintain a cumulative scientific record. A credible negative result is as valuable as a positive one. Do not attempt to establish a preferred astronomical or geological explanation before testing the signal itself.
+Construct physical models independently of the event record. Freeze astronomical constraints, dynamics, amplitudes, response and uncertainties before any geological comparison. Never adjust parameters, phases, time origins, force laws, population weights or selection criteria to align with extinction or impact dates. Preserve all earlier code, data, results and logs. Suspend 0005b and deprioritize fossil observation work. The former 0006 comparison was a prospective task only. The next log after 0005b is 0006 for the astrophysical inventory. The priorities here supersede earlier sequencing and any previous requirement to establish a fossil signal first.
 
-### Core questions
+### Active programme
+
+1. Inventory Galactic, stellar, Solar System and radiation timescales. Keep periods, durations, delays and stochastic waiting times distinct. Track expected amplitude, observable, coherence, constraints and transfer to Earth for each mechanism in MECHANISMS.md. Use viable, constrained, disfavored or unresolved with a stated scope. Continue the separate claim ledger.
+2. Derive vertical restoring forces including radial gradients and finite excursions. Compare independent models with MWPotential2014, McMillan17 and Cautun20 over 250, 500 and longer diagnostic windows. Use observationally motivated ensembles, shared physical units, uncertainty and integration checks. Measure crossings, frequencies, harmonics, phase dispersion, drift, radial coupling and time-dependent structure.
+3. Compute tidal tensors, then secular and direct comet dynamics, loss-cone replenishment, encounters, clouds, delays and planetary impact transfer. Evaluate radiation, cosmic rays, supernovae and other couplings separately.
+4. Test independently allowed thin disks, substructure, planetary secular dynamics, distant companions, spiral arms, bars and collective modes. Derive exclusion regions and stability and detectability limits.
+5. After benchmarking established processes, investigate coupled oscillators, mixing, modulation of stochastic hazards, resonances, amplification and synchronization. Require equations, independently justified parameters, falsifiers and genuine predictions for new models.
+6. Only after predictions are frozen, compare with the archived geological and impact constraints, propagating observational and phase uncertainties and benchmarking against nonperiodic and generic periodic models.
+
+Continue numbering, commit plans before experiments and report unfavorable outcomes. Each log should give the scientific rationale, relevant literature, equations, assumptions, implementation, figures, quantitative uncertainty, validation, interpretation and next test. Read MECHANISMS.md along with the session protocol. For astronomical work state frame, time sign, units, model version and reproducibility limits.
+
+### Geological comparison questions retained for Stage VI
 
 1. What exactly has been claimed, reproduced, disputed or ruled out in the literature?
 2. Does extinction exhibit a periodic component after accounting for dating, fossil preservation, sampling, interval lengths, event selection and temporal dependence?
@@ -106,7 +117,9 @@ One concrete follow-up and its scientific rationale.
 
 In `FINDINGS.md` keep one row per claim: ID | precise claim | status | evidence/logs | limitations/contrary evidence | next decisive test. Statuses: literature-reported, reproduced, independently-supported, inconclusive, contradicted, superseded. Do not promote a reported claim merely because several papers reuse the same data. Treat reproduction as distinct from independent confirmation. `STATE.md` should fit on roughly one screen and name the next executable action. Update `README.md` at milestones rather than on every run.
 
-## 2. Initial investigations — establish the scientific baseline
+## 2. Historical baseline and deferred comparison protocol
+
+This section preserves the original scientific specifications. Logs through 0005a have been executed to the extent documented in their records. Further fossil work and the comparison below are deferred. The old proposed number 0006 below has been released.
 
 ### Log 0001 — Literature and controversy map
 
@@ -153,7 +166,7 @@ Before performing a new confirmatory analysis, benchmark all proposed tests on s
 
 Reconstruct continuous or interval-integrated marine extinction intensities from the genus and occurrence records using explicit risk sets and alternative estimators (e.g. extinction fraction, per-capita and sampling-aware boundary-crosser approaches; verify each definition). Account for the Signor–Lipps effect, incomplete preservation, unequal stage lengths, taxonomic revisions and sampling effort. Record the distinction between last occurrence and true extinction. Do not treat an interval's entire extinction count as occurring at a precisely dated midpoint or boundary. Analyze origination and standing diversity separately. Compare the original and latest chronologies, inspect the spectrum of interval durations and sampling covariates, and test whether observation effects can generate a 26–27 Myr feature. Publish machine-readable series, uncertainty and plots.
 
-### Log 0006 — Modern model comparison and temporal persistence
+### Deferred Stage VI — Modern model comparison and temporal persistence
 
 Compare models on the extinction data using the calibrated methods. Include at least:
 
@@ -175,7 +188,7 @@ Use generalized Lomb–Scargle or weighted harmonic regression as descriptive me
 
 At the end of this stage issue a decision memo: supported / inconclusive / contradicted, what signal remains, and which independent evidence could change the conclusion. Only proceed to expensive mechanism modeling if justified by evidence or a separately motivated falsification objective.
 
-## 3. Subsequent research — physical origin and independent tests
+## 3. Physical research questions under the active programme
 
 These are a backlog, not conclusions. Split them into new numbered logs when executed. Extend or abandon branches based on the evidence ledger.
 
@@ -209,6 +222,6 @@ Every quantitative claim must link to an executable experiment, input provenance
 
 Maintain the distinction between reported significance, globally calibrated significance, predictive performance, independent replication and causal explanation. Track all analytic flexibility, including search ranges, event filtering, data windows, multiple datasets and competing estimators. Record negative results, abandoned approaches and corrections. Write a synthesis after every major phase, not a paper after every log. A final paper should have a logical narrative: question → data/chronology → methods and controls → evidence → mechanism constraints → limitations and predictions.
 
-## 5. First execution directive
+## 5. Continuation
 
-Start now by inspecting the repository and creating the minimal persistent structure. Execute Log 0001: build the literature/evidence map, identify opposing statistical conclusions and determine where the original data can be acquired. Begin Log 0002 in the same session if feasible. Then reproduce the first historical result as soon as inputs are verified. Do not spend the session only expanding this roadmap. Produce tangible research outputs and leave STATE.md with the exact next command or scientific question. Revisit the roadmap after each completed investigation; add new tasks when they are motivated by results, not by the desire to keep generating material. Do not claim the 26 Myr cycle exists until the evidence warrants it.
+Follow STATE.md and ROADMAP.md within the active programme. The original initialization directive is complete. Keep the first investigations reproducible and separate from astronomical inference. Update the resume point, both ledgers and priorities as results accrue.
