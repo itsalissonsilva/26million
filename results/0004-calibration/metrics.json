@@ -1,0 +1,17 @@
+{
+  "critical_R": 0.7291174874881952,
+  "rejection_rates": {
+    "26 Myr, amplitude 0.5": 0.0626,
+    "26 Myr, amplitude 0.95": 0.1439,
+    "26 Myr, amplitude 0.95 + 3 Myr scatter": 0.0897,
+    "26 Myr, amplitude 0.95 + phase shift": 0.1318,
+    "4 Myr gap": 0.0065,
+    "40 Myr, amplitude 0.95": 0.1482,
+    "Correlated stages + trend + warp": 0.0254,
+    "Four clusters": 0.779,
+    "Observation trend": 0.0531,
+    "Stage maxima": 0.0334,
+    "Uniform check": 0.0477
+  },
+  "trial_frequencies": 181
+}

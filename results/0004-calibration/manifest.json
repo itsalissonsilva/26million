@@ -1,0 +1,23 @@
+{
+  "command": "python -m experiments.0004-calibration.run",
+  "commit": "f22f83bcf95b344e27908c2f19c7951dd7bae4f0",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 78.021,
+  "finished_utc": "2026-12-12T14:12:11.495780+00:00",
+  "input_and_code_sha256": {
+    "configs/0004-calibration.json": "194b21a5ff9344989a18d0282eb119c550c81fa6c9cc92ea4582d598775f8cad",
+    "data/processed/ics-2026-06.csv": "0b134c79e3dd01025bfbb3b582e2466ffb546087e7140b60a773dd401eeec9c4",
+    "experiments/0004-calibration/run.py": "6b0dbe2c42c5dca9632cb3da02f29142aa5fa09e7b47a0c66307570f3c7d1fe8",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": 260004
+}

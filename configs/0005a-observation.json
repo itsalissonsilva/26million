@@ -1,0 +1,7 @@
+{
+  "seed": 260051,
+  "resamples": 2000,
+  "pilot": "configs/0005-ranges.json",
+  "baseline": "results/0005-ranges/intervals.csv",
+  "alternative_aquitanian_base_ma": 23.04
+}

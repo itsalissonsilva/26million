@@ -1,0 +1,7 @@
+# Log 0005a observation audit plan
+
+2026-12-12 UTC. Exploratory follow-up to 0005. The pilot returned no strictly coded entrant losses in the Changhsingian. Check whether this stage can even be assigned a single-stage last record in the source crosswalk. Report all stages with no such code and the fraction of inclusive entrant endings falling there. Do not interpret zeros in those stages biologically.
+
+Independently, measure gaps inside PBDB genus ranges with the same frozen 260 Ma window and occurrence screen. For each interior stage ask how many genus labels recorded both earlier and later also appear in the stage. Report presence fractions and compare with the subset required to occur in both adjacent stages. Repeat the pooled calculation after excluding stages with no assigned collections. Estimate 95% percentile intervals by resampling whole genus histories with replacement 2,000 times, preserving within-name dependence. This measures sensitivity to the observed mix of genera. Neither estimator is an unbiased preservation probability. No frequency test. Check denominators with a hand-built series and match the archived range counts exactly.
+
+Exploratory sensitivity prompted by zero eligible Aquitanian records in 0005 and the chart discrepancy in 0002. Repeat containment with the PDF's 23.04 Ma base of the Aquitanian in place of the RDF's 23.03. Report the number of recovered observations and changes to last records across all stages. Preserve both input snapshots and the original results.

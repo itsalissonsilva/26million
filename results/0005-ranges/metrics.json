@@ -1,0 +1,14 @@
+{
+  "duplicate_key_rows": 38,
+  "included": 34703,
+  "invalid_or_unmapped": 1066,
+  "pbdb_covered_missing_genus": 4101,
+  "pbdb_eligible_occurrences": 138376,
+  "pbdb_genus_names": 2750,
+  "pbdb_outside_or_straddling": 38963,
+  "sep_bivalve_names_in_window": 2390,
+  "shared_bivalve_name_strings": 1406,
+  "source_rows": 35826,
+  "strict_rows": 23433,
+  "unresolved_names": 29
+}
