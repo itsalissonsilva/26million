@@ -1,5 +1,22 @@
 # Data inventory and conventions
 
+## Astronomical models · 2026-12-12 UTC
+
+All astronomical inputs are independent of the fossil and impact records. The [review](astrophysics.md) records the actual constraints, their limitations and the reference literature. The [astronomy bibliography](astrophysics.bib) complements the existing [historical bibliography](references.bib). Published quantities, illustrative scenarios and conditional sensitivities are separated in logs 0006–0012. No raw Gaia archive was fitted here.
+
+The [galpy 1.12.2 release](https://pypi.org/project/galpy/1.12.2/) supplies [Bovy's MWPotential2014](https://doi.org/10.1088/0067-0049/216/2/29), [McMillan17](https://doi.org/10.1093/mnras/stw2759) and [Cautun20](https://doi.org/10.1093/mnras/staa1017). Only derived numerical samples and their metadata are stored. See the [upstream software and license](https://github.com/jobovy/galpy). The [generator](../experiments/0008-galactic-orbits/prepare.py) uses explicit internal units with physical-unit conversion outside the potential calls. A project-local [.galpyrc](../.galpyrc) holds unit defaults and disables update checks. Each [compressed NumPy archive](../data/processed/galactic/) has a sibling JSON file containing package versions, runtime, scales, SHA-256 and script/config hashes. A raw byte mismatch across builds requires a scientific comparison of the numeric arrays. Do not replace the archived tables silently.
+
+| Field | Definition |
+| --- | --- |
+| R, z | Cylindrical radius in kpc, nonnegative height in kpc. Plane reflection is applied by the integrator. |
+| phi | Potential in (km/s)², indexed by R then z. An additive constant has no dynamical significance. |
+| rc, zc, fr, fz | Withheld positions in kpc and direct radial and vertical accelerations in (km/s)²/kpc. Seed 260009. |
+| [Orbit draws](../results/0008-galactic-orbits/initial.csv) | Draw zero gives the reference state. Others are paired by row ID across fields. Height is in pc, speeds in km/s, angular speed and slope in km/s/kpc and density in solar masses per cubic parsec. The last three field parameters apply to the local smooth model. |
+| [Tidal tensor](../results/0009-tides/tensor.csv) | Lookback time in Myr. Six independent symmetric entries in Myr⁻², fixed Galactocentric Cartesian axes. Differential acceleration equals T times separation. |
+| [Frequencies](../results/0011-sideband/diagnostics.csv) | Periods in Myr. The f symbols in the spectral work denote cycles per Myr, unlike angular frequencies in the density calculation. Amplitudes are fractions of the weighted mean. |
+
+## Historical snapshots
+
 Snapshot date 2026-12-12 UTC. The [download manifest](../data/manifests/downloads.json) records retrieval time, bytes, SHA-256 and exact URL for each of eight inputs. [Queries](../configs/0002-sources.json) are executable via the [fetcher](../experiments/0002-inputs/fetch.py). Use a new snapshot name and retain the previous manifest on update. The [audit](logs/0002-data.md) and [coverage table](../results/0002-inputs/pbdb-coverage.csv) describe what was actually acquired.
 
 ## Historical observations

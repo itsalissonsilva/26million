@@ -12,5 +12,13 @@ All entries below were opened on 2026-12-12 UTC. Plans preserve the choices made
 | [0004](0004-calibration.md) | Can twelve-event scans discriminate periodicity? | Completed simulation benchmark. Poor power and null sensitivity. | [Plan](0004-plan.md) |
 | [0005](0005-ranges.md) | What do recorded marine genus endings show? | Completed first stage-based reconstruction | [Plan](0005-plan.md) |
 | [0005a](0005a-observation.md) | Which zeros follow from observation rules? | Completed crosswalk, internal-gap and boundary audit | [Plan](0005a-plan.md) |
+| [0005b](0005b-suspended.md) | Conditional fossil presence | Superseded before fitting. Suspended by redirection. | [Original priorities](https://github.com/itsalissonsilva/26million/blob/9836957/ROADMAP.md) |
+| [0006](0006-landscape.md) | Which Galactic, stellar and planetary timescales matter? | Completed initial astrophysical review and scale inventory | [Plan](0006-plan.md) |
+| [0007](0007-density.md) | What density and disk thickness could yield rapid crossings? | Completed local analytical and numerical bounds | [Plan](0007-plan.md) |
+| [0008](0008-orbits.md) | How do Solar trajectories vary with the field? | Completed four paired ensembles and convergence tests | [Plan](0008-plan.md) |
+| [0009](0009-tides.md) | Which components reach the Galactic tide? | Completed static and rotating-bar calculations | [Plan](0009-plan.md) |
+| [0010](0010-comets.md) | How much modulation survives one comet orbit? | Completed analytical response and selected direct checks | [Plan](0010-plan.md) |
+| [0011](0011-sideband.md) | Does radial motion mix with the fourth vertical harmonic? | Completed exploratory frequency and control tests | [Plan](0011-plan.md) |
+| [0012](0012-profile.md) | Does disk profile shape determine sideband amplitude? | Completed matched-field comparison | [Plan](0012-plan.md) |
 
-Next unassigned continuation is 0005b. See [state](../../STATE.md), [roadmap](../../ROADMAP.md) and [ledger](../../FINDINGS.md).
+Next unused number is 0013. [State](../../STATE.md) · [Roadmap](../../ROADMAP.md) · [Claims](../../FINDINGS.md) · [Mechanisms](../../MECHANISMS.md)

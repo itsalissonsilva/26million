@@ -1,10 +1,10 @@
 # Research state · 2026-12-12 UTC
 
-**C010 remains inconclusive.** The historical fits and alignment count reproduce. Search and chronology sensitivity, low power and observation gaps prevent a stable-hazard inference. No causal model selected.
+**Active direction** · Independent astronomical dynamics and physical response. [0005b](research/logs/0005b-suspended.md) is suspended. Preserve the geological baseline. No event dates or phase fitting before Stage VI.
 
-**Last verified milestone** · [0005a](research/logs/0005a-observation.md), run code 2cdffc9, results 9660b48. Genus labels appeared in 9,035/19,009 bracketed stage pairs. Resolving a 0.01 Myr chart discrepancy admitted 610 PBDB records. Seven experiment manifests checked, 11 tests passed. [Evidence](FINDINGS.md) · [Priorities](ROADMAP.md) · [Log index](research/logs/INDEX.md)
+**Last verified investigation** · [0012](research/logs/0012-profile.md), run code 8b9ab4b. [0008](research/logs/0008-orbits.md) found no 26–27 Myr crossings in the paired ensembles. [0011](research/logs/0011-sideband.md) identified a weak 4fz − fR tidal line at 26.46 Myr in the McMillan17 reference. Its strength is highly profile sensitive. [0010](research/logs/0010-comets.md) measured a single-orbit response only. C010 and C041 remain inconclusive.
 
-**Resume** · Read [AGENTS.md](AGENTS.md), the ledger, roadmap, [0004](research/logs/0004-calibration.md), [0005](research/logs/0005-ranges.md) and 0005a. From the root in the [environment](README.md) run
+**Resume** · Read [AGENTS.md](AGENTS.md), [ROADMAP.md](ROADMAP.md), [FINDINGS.md](FINDINGS.md), [MECHANISMS.md](MECHANISMS.md) and [0009](research/logs/0009-tides.md) through [0012](research/logs/0012-profile.md). With the [root environment](README.md) run
 
 ```sh
 git status --short --branch
@@ -12,6 +12,6 @@ python experiments/0002-inputs/verify.py
 python -m pytest -q -p no:cacheprovider
 ```
 
-**Next investigation 0005b** · Can duration and collection effort predict withheld-stage occurrence among bracketing bivalve genera? Write a dated plan before fitting. Use the [frozen occurrences](data/processed/pbdb-bivalvia-2026-12-12.csv.gz) and [stage audit](results/0005a-observation/audit.csv). Compare a constant baseline with effort and duration under contiguous held-out blocks, both Aquitanian calibrations and both bracketing rules. Keep empty stages distinct. This diagnoses observation bias before any hazard search.
+**Next · 0013** · Which stellar and gas profiles near the midplane are compatible with independent force measurements, and do they retain M11? Before fitting, freeze source measurements, likelihood, profile families, controls, and orbital diagnostics in a new numbered plan. Start from [the 0012 comparison](results/0012-profile/profiles.csv). Check local columns and Kz over the actual Solar height range, then assess the sideband without selecting models by its period.
 
-**Outstanding** · Need the 1984 intensity ranks and boundaries, original 1986 series and 2014 substage reductions. Continue retrieval separately. Block 0006 until observation, shared dating, power and search calibration are adequate. No mechanism fitting or future extinction forecast.
+**Open limitations** · No joint Galactic posterior, live disk history, population-level injection or impact calculation. Static 4 Gyr runs resolve mathematical frequencies only. Historical input gaps are preserved in [the inventory](research/data_inventory.md).

@@ -1,0 +1,29 @@
+{
+  "command": "python -m experiments.0012-profile.run",
+  "commit": "8b9ab4b846e0509134439842c6871462708850a0",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 16.37,
+  "finished_utc": "2026-12-12T16:12:25.226679+00:00",
+  "input_and_code_sha256": {
+    "configs/0008-galactic-orbits.json": "272e659bf3f8292356ec3ce5d5e734ab3a8696f4b5011571a33665c3df25eb66",
+    "configs/0012-profile.json": "e370e4cf63e0309f5f6ffed704218aa5415a5ee40ae2a8e0facf4f24d4ed80b9",
+    "experiments/0011-sideband/run.py": "b8aa053502e81a93b59b60bb159af3b08e1382d6a1e0446893cf7bde71a0bef7",
+    "experiments/0012-profile/run.py": "4fc53faa3e4998dec1a5a61e405edf32128294ba9504a402e34342f1bae488b3",
+    "results/0011-sideband/diagnostics.csv": "992520c2c620fb3e4abda5c85fcc3c52a17b3d6ab3695797d5f2d540736b973e",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/tides.py": "0c0b633d24bffd6feb53381723bdd6c0cc82687fa37bb1df06a4d71265d3259a"
+  },
+  "python": "3.14.3",
+  "seed": null
+}
