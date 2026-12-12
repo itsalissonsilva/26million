@@ -1,0 +1,15 @@
+{
+  "seed": 260008,
+  "draws": 128,
+  "windows_myr": [250, 500, 1000],
+  "step_myr": 0.25,
+  "reference": {"R_kpc": 8.23, "z_pc": 20.8, "U": 10.5, "W": 7.3, "omega": 30.39},
+  "sd": {"R_kpc": 0.06, "U": 1.5, "W": 0.4, "omega": 0.15},
+  "z_pc_range": [5,25],
+  "smooth": {"density_range": [0.08,0.12], "vc": [234,4], "slope": [-2,1.5], "h_pc": 200, "rd_kpc": 3},
+  "comparison_myr": [26,27],
+  "fields": {"MWPotential2014": [8.0,220.0], "McMillan17": [8.21,233.1], "Cautun20": [8.122,229.0]},
+  "R_grid_kpc": [5,14,91],
+  "z_grid_kpc": [0,0.40,41],
+  "checks": 80
+}

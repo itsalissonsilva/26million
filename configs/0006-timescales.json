@@ -1,0 +1,16 @@
+{
+  "seed": null,
+  "vc": 234,
+  "radius": 8.23,
+  "slope": -2,
+  "density": 0.10,
+  "bar_speeds": [38,40,42],
+  "spiral_speeds": [18,20,28.2],
+  "au": [10000,20000,50000,100000],
+  "wide_binary_periods": [26,27],
+  "modulations": [1.2,2.4],
+  "cloud_pc": 20,
+  "cloud_kms": 15,
+  "flyby_pc": 1,
+  "flyby_kms": 40
+}
