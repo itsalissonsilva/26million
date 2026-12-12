@@ -1,4 +1,5 @@
 """Audit immutable downloads and produce a dated interval inventory."""
+import gzip
 from pathlib import Path
 
 import matplotlib
@@ -56,7 +57,7 @@ def main():
     rs = events("data/processed/rs1984-events.csv")
     mb = events("data/processed/mb2014-events.csv")
     stages = ics_stages()
-    stages.to_csv(PROCESSED / "ics-2026-06.csv", index=False, float_format="%.9g")
+    stages.to_csv(PROCESSED / "ics-2026-06.csv", index=False, float_format="%.9g", lineterminator="\n")
     raw = rdata.read_rda(RAW / "sepkoski_raw.rda")["sepkoski_raw"]
     genera = rdata.read_rda(RAW / "sepkoski.rda")["sepkoski"]
     pb = pd.read_csv(RAW / "pbdb-bivalvia.csv", low_memory=False)
@@ -67,12 +68,17 @@ def main():
             raise ValueError("Invalid age range")
     if not pb.occurrence_no.is_unique or not refs.reference_no.is_unique:
         raise ValueError("Repeated PBDB record identifier")
+    # Freeze the public fields required for replicating the range and sampling pilot.
+    fields = ["occurrence_no", "collection_no", "reference_no", "genus", "max_ma", "min_ma"]
+    snapshot = PROCESSED / "pbdb-bivalvia-2026-12-12.csv.gz"
+    payload = pb[fields].to_csv(index=False, lineterminator="\n").encode("utf-8")
+    snapshot.write_bytes(gzip.compress(payload, compresslevel=6, mtime=0))
     spans = pb.max_ma - pb.min_ma
     labels = set(genera.interval_max) | set(genera.interval_min)
     stats = dict(
         rs_events=len(rs), mb_events=len(mb), ics_ages=len(stages),
         ics_internal_gaps_or_overlaps=int(stages.young_boundary.str.startswith("top:").sum() - 1),
-        pbdb_intervals=len(intervals), pbdb_occurrences=len(pb),
+        pbdb_intervals=len(intervals), pbdb_occurrences=len(pb), pbdb_subset_sha256=digest(snapshot),
         pbdb_collections=pb.collection_no.nunique(), pbdb_reference_rows=len(refs),
         pbdb_referenced_ids=pb.reference_no.nunique(),
         pbdb_unmatched_references=len(set(pb.reference_no) - set(refs.reference_no)),

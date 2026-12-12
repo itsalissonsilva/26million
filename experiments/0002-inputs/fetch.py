@@ -1,4 +1,5 @@
 """Fetch public data once. Preserve each raw file and reject snapshot drift."""
+import argparse
 import hashlib
 import json
 import subprocess
@@ -33,17 +34,23 @@ def fetch(name, url, records):
             records[name] = dict(url=url, sha256=digest, bytes=len(data),
                                  acquired_utc=datetime.now(timezone.utc).isoformat())
             temp = MANIFEST.with_suffix(".tmp")
-            temp.write_text(json.dumps(records, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+            temp.write_text(json.dumps(records, indent=2, sort_keys=True) + "\n",
+                            encoding="utf-8", newline="\n")
             temp.replace(MANIFEST)
         print(name, len(data), digest, flush=True)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--sepkoski-only", action="store_true", help="Only inputs for the range pilot")
+    args = parser.parse_args()
     RAW.mkdir(parents=True, exist_ok=True)
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     records = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     failed = []
     for name, url in json.loads(Path("configs/0002-sources.json").read_text()).items():
+        if args.sepkoski_only and name not in ("sepkoski_raw.rda", "sepkoski.rda", "interval_table.csv"):
+            continue
         try:
             fetch(name, url, records)
         except (ValueError, subprocess.CalledProcessError) as exc:

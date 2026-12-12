@@ -1,0 +1,32 @@
+{
+  "impact": {
+    "global_max_R": 0.35208300296997447,
+    "global_max_myr": 25.829999999999664,
+    "n": 37,
+    "nearest_peak_R": 0.35208300296997447,
+    "nearest_peak_myr": 25.829999999999664,
+    "phase_at_peak_ma": 15.918847760013414,
+    "phase_at_target_ma": 16.00837938394342,
+    "target_myr": 25.8
+  },
+  "including_potential": {
+    "global_max_R": 0.6788475891179329,
+    "global_max_myr": 26.829999999999643,
+    "n": 10,
+    "nearest_peak_R": 0.6788475891179329,
+    "nearest_peak_myr": 26.829999999999643,
+    "phase_at_peak_ma": 11.196510708621497,
+    "phase_at_target_ma": 10.560708161573855,
+    "target_myr": 27
+  },
+  "marine_extinction": {
+    "global_max_R": 0.773539600722417,
+    "global_max_myr": 26.979999999999638,
+    "n": 8,
+    "nearest_peak_R": 0.773539600722417,
+    "nearest_peak_myr": 26.979999999999638,
+    "phase_at_peak_ma": 11.898171938908252,
+    "phase_at_target_ma": 11.82816662818665,
+    "target_myr": 27
+  }
+}

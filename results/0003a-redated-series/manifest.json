@@ -1,0 +1,22 @@
+{
+  "command": "python -m experiments.0003a-redated-series.run",
+  "commit": "d7c090f3de84ef7c8789e4fb6ddfff010e018dca",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 3.836,
+  "finished_utc": "2026-12-12T14:05:29.022699+00:00",
+  "input_and_code_sha256": {
+    "configs/0003a-redated-series.json": "03b9d26b7d4fd228785fbf13dcb686e2cc1a46bb6cbd5f8d17e6afad715d88fb",
+    "data/processed/rc2015-events.csv": "c2466dae4278fece6770dc62cc7200df8f3e526716cc7821ac59321fc166886b",
+    "experiments/0003a-redated-series/run.py": "9b6bd3733f37a5fc1d7682f9b4dc43851e57affc62567d2aad11524ffb0b3b4d",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "python": "3.14.3",
+  "seed": null
+}

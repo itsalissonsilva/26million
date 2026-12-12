@@ -5,5 +5,5 @@
   "raw": "data/raw/sepkoski_raw.rda",
   "harmonized": "data/raw/sepkoski.rda",
   "crosswalk": "data/raw/interval_table.csv",
-  "occurrences": "data/raw/pbdb-bivalvia.csv"
+  "occurrences": "data/processed/pbdb-bivalvia-2026-12-12.csv.gz"
 }
