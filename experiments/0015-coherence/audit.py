@@ -141,11 +141,19 @@ def main():
         for key, expected in info["sha256"].items():
             if digest(key) != expected:
                 raise ValueError(key)
+        proxy = root/"proxies.json"
+        if proxy.exists():
+            for key, expected in read_json(proxy)["sha256"].items():
+                if digest(key) != expected:
+                    raise ValueError(key)
+            print("Verified supplementary timing controls")
         pd.testing.assert_frame_equal(pd.read_csv(root/"agreement.csv"), data, check_exact=False)
         print("Verified", len(info["sha256"]), "digests and", summary["rows"], "phase rows")
         return
     data.to_csv(root/"agreement.csv", index=False, lineterminator="\n")
-    paths.extend([p for p in root.iterdir() if p.name != "audit.json" and p.is_file()])
+    # The later proxy calculation consumes this manifest, so keep hashes acyclic.
+    later = {"audit.json", "proxy_reference.csv", "proxies.json"}
+    paths.extend(p for p in root.iterdir() if p.name not in later and p.is_file())
     from datetime import datetime, timezone
     from time import perf_counter
     import subprocess
