@@ -1,12 +1,54 @@
 # 26million
 
-**Can astronomical dynamics generate a persistent or intermittent forcing on timescales of tens of millions of years?** This project studies the physics of that question independently of the proposed 26–27 Myr extinction periodicity. The geological record will provide a later observational test. No impact or extinction dates enter the astronomical integrations.
+Do extinction rates peak roughly every **26–27 million years (Myr)**? David M. Raup and J. John “Jack” Sepkoski Jr. brought this question to prominence in [*Periodicity of extinctions in the geologic past* (1984)](https://doi.org/10.1073/pnas.81.3.801). They identified 12 peaks in marine family extinction over 250 Myr and reported a statistically significant period near 26 Myr.
+
+[Their 1986 study](https://pubmed.ncbi.nlm.nih.gov/11542060/) extended the analysis to genera. Using updated marine genus records and the 2012 geological timescale, [Melott & Bambach (2014)](https://doi.org/10.1666/13047) reported a 27 Myr component in extinction intensity. [Rampino & Caldeira (2015)](https://doi.org/10.1093/mnras/stv2088) found spectral peaks at 25.8 Myr for 37 terrestrial impact craters and 27.0 Myr for eight redated marine extinction episodes.
+
+Statistical significance depends on the chronology and the model of chance variation. [Hoffman (1985)](https://doi.org/10.1038/315659a0) showed that the original result depended on event definitions and geological dating. [Meier & Holm-Alwmark (2017)](https://doi.org/10.1093/mnras/stx211) found a weaker crater peak with revised ages and no significant periodicity when simulations allowed for clustering. [Our reconstruction](research/logs/0003-historical.md) shows how accounting for the range of periods searched can also weaken the evidence. A stable extinction cycle remains an open question.
+
+## Could this timescale have an astrophysical origin?
+
+The [Nemesis hypothesis](https://doi.org/10.1038/308715a0) invoked a [distant solar companion](https://doi.org/10.1038/308713a0) that periodically disturbed the Oort cloud. [Rampino & Stothers (1984)](https://doi.org/10.1038/308709a0) proposed that as the Sun oscillates vertically through the Galactic plane, encounters with interstellar clouds could trigger comet showers. Galactic tides can [change cometary angular momentum](https://doi.org/10.1016/0019-1035%2886%2990060-6) and potentially [modulate the influx of comets](https://doi.org/10.1006/icar.1995.1124). [Randall & Reece (2014)](https://doi.org/10.1103/PhysRevLett.112.161301) explored stronger tides from a thin dark matter disk, motivated by a separate proposed crater period near 35 Myr.
+
+[Feng & Bailer-Jones (2013)](https://doi.org/10.1088/0004-637X/768/2/152) found that a uniform random model explained mass extinction dates as well as their solar orbit models. We ask whether the dynamics alone generate a 26–27 Myr tide strong and coherent enough to affect the Solar System. We integrate the Sun’s orbit in [observationally constrained models of the Milky Way](research/astrophysics.md) and calculate the tide without fitting parameters or phases to extinction or impact dates.
+
+## A candidate 26.46 Myr component in the vertical tide
+
+The Sun crosses the plane twice per vertical oscillation. In our [500 Myr simulations](research/logs/0008-orbits.md), median crossing intervals range from 46 to 54 Myr. A shorter period appears in the **vertical tidal compression** $K(t)=\partial^2\Phi/\partial z^2$, the curvature of the Galactic potential at the Sun. Across a small vertical separation $\Delta z$, the tide produces a relative vertical acceleration of $-K(t)\Delta z$.
+
+In a harmonic potential, vertical curvature is independent of height. In a symmetric, anharmonic disk, it varies with distance from the plane and can contain even harmonics of the vertical frequency $f_z$. Radial motion at frequency $f_R$ can modulate the fourth harmonic. This nonlinear mixing generates sidebands. The lower one has frequency
+
+$$
+f_{\mathrm{mix}} = 4f_z - f_R.
+$$
+
+Our reference orbit in the [McMillan (2017) potential](https://doi.org/10.1093/mnras/stw2759) has vertical and radial periods of 91.39 and 167.32 Myr. The combination predicts **26.46 Myr**, matching a weak peak in the simulated tide. Because we [selected the combination after inspecting the spectrum](research/logs/0011-sideband.md), the agreement with the historical band is exploratory. The same calculation in other potentials gives different periods and amplitudes.
+
+| Galactic potential | Sideband period | Amplitude relative to mean compression |
+| --- | ---: | ---: |
+| [McMillan17](https://doi.org/10.1093/mnras/stw2759) | **26.46 Myr** | **0.80%** |
+| [Cautun20](https://doi.org/10.1093/mnras/staa1017) | 27.31 Myr | 0.97% |
+| [MWPotential2014](https://doi.org/10.1088/0067-0049/216/2/29) | 31.17 Myr | 0.32% |
+| [Local smooth model](research/logs/0008-orbits.md) | 26.97 Myr | 0.0205% |
+
+![Vertical tidal spectra for four Galactic potentials comparing reference and nearly circular Solar orbits](results/0011-sideband/sidebands.png)
+
+*Dotted lines mark [periods derived from each reference orbit](results/0011-sideband/diagnostics.csv). Shading marks 26–27 Myr. Reducing radial motion (orange) weakens the sideband but also changes the guiding radius. The 4 Gyr integrations resolve frequencies in static potentials. They cannot establish phase coherence in the evolving Galaxy.*
+
+## What remains open?
+
+In a separate [1 Gyr ensemble](results/0011-sideband/metrics.json), varying the Sun’s initial position and velocity in a fixed McMillan17 potential gave predicted periods of 25.61–27.60 Myr (5th–95th percentiles). The amplitude is especially sensitive to disk structure. In a [controlled local model](research/logs/0012-profile.md), an exponential cusp yielded about 48 times the sideband amplitude of a smooth profile. Both had the same 400 pc scale, midplane curvature and height-integrated curvature.
+
+Which mass components generate the signal? Decomposing $K(t)=\sum_i K_i(t)$ along a common orbit and comparing complex Fourier coefficients can show which stellar, gas, bulge and halo contributions reinforce or cancel one another. We still need to propagate McMillan’s correlated parameter uncertainties through both the orbit and the tidal spectrum, test smoother stellar and gas profiles and measure long-term phase drift.
+
+[Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the 26.46 Myr component modulates the influx of Oort cloud comets, terrestrial impact rates or extinction risk remains unknown.
+
+## Research documentation
 
 [Research state](STATE.md) · [Mechanisms](MECHANISMS.md) · [Claim ledger](FINDINGS.md) · [Research logs](research/logs/INDEX.md) · [Roadmap](ROADMAP.md) · [Astrophysics review](research/astrophysics.md) · [Bibliography](research/astrophysics.bib)
 
-## Initial astrophysical results · 12 December 2026
-
-Successive Solar plane crossings are too slow in the tested models. **A weaker combination of radial and vertical frequencies can produce a tidal line near 26–27 Myr.** Its period, phase and amplitude vary across plausible orbit and mass assumptions. Whether the actual Galaxy sustains it, how comets respond and whether it has any effect on Earth remain open.
+<details>
+<summary>Detailed astrophysical results and research logs · 12 December 2026</summary>
 
 | Investigation | Main result |
 | --- | --- |
@@ -18,9 +60,7 @@ Successive Solar plane crossings are too slow in the tested models. **A weaker c
 | [Frequency mixing](research/logs/0011-sideband.md) | The exploratory combination 4fz − fR gives 26.46 Myr in the McMillan17 reference with amplitude 0.80% of mean vertical compression. Cautun20 gives 27.31 Myr and MWPotential2014 gives 31.17. |
 | [Vertical force profiles](research/logs/0012-profile.md) | Holding midplane and integrated vertical curvature fixed, two local profiles at L = 400 pc differ roughly 48-fold in their own sideband amplitudes. The higher harmonics are sensitive to how the model represents the plane. |
 
-![Predicted frequency combinations and nearly circular controls](results/0011-sideband/sidebands.png)
-
-The shaded band is the historical question. The dotted marker is calculated from each orbit. The long static integrations resolve frequencies in the equations. They do not reconstruct the Sun's actual history over billions of years. The frequency combination was investigated after inspecting a model spectrum. No detection in nature or causal explanation is claimed.
+</details>
 
 ## Reproduce the astrophysical work
 
