@@ -1,0 +1,105 @@
+{
+  "command": "python -m experiments.0014-refit.fit",
+  "commit": "71043ba589f803d188677c88d4b8589629721c22",
+  "dependencies": {
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 97.53335890000017,
+  "finished_utc": "2026-12-14T03:18:37.888219+00:00",
+  "history": [
+    {
+      "ess": 8249.210368739316,
+      "fit": "exp",
+      "max_weight": 0.0004116798308565602,
+      "passed": true,
+      "phi_median_span": 0.6239027050709751,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 13698.133124639178,
+      "fit": "exp_free",
+      "max_weight": 0.00019725097028143855,
+      "passed": true,
+      "phi_median_span": 1.0084613077373774,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 8188.366297923945,
+      "fit": "core",
+      "max_weight": 0.00038896534180259015,
+      "passed": true,
+      "phi_median_span": 0.26999801646036303,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 13796.408590927806,
+      "fit": "core_free",
+      "max_weight": 0.00019009722711790678,
+      "passed": true,
+      "phi_median_span": 1.395693307133513,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 6161.489792020409,
+      "fit": "sech",
+      "max_weight": 0.0004993586707936523,
+      "passed": true,
+      "phi_median_span": 0.4365968907971478,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 10858.875342192441,
+      "fit": "sech_free",
+      "max_weight": 0.00024305481629860546,
+      "passed": true,
+      "phi_median_span": 1.306839343761851,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 8771.570699191934,
+      "fit": "sech_alt",
+      "max_weight": 0.00034951112986119634,
+      "passed": true,
+      "phi_median_span": 0.7733582290608751,
+      "positive": 65491,
+      "proposals": 65536
+    },
+    {
+      "ess": 6067.927181240688,
+      "fit": "sech_gas",
+      "max_weight": 0.0005048937670630362,
+      "passed": true,
+      "phi_median_span": 0.6935669996707929,
+      "positive": 65491,
+      "proposals": 65536
+    }
+  ],
+  "input_and_code_sha256": {
+    "configs/0013-components.json": "211e3ba4daf9a088ed565e62d29f61653827f39d8b07df4d471310541bc3a839",
+    "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
+    "data/manifests/vertical-refit.json": "7bf3c8c659adb96105eae71a737e679590f9a0ed8208024ab6d65f0137aef043",
+    "experiments/0014-refit/fit.py": "9b0713675a2160f5b5a7bf30489fa37f598e42cde19b9f69fa58063a356ab639",
+    "research/logs/0014-plan.md": "b8b5e4f8c2d4e74a3572f2acd54bf26aad2dc6e0d5aa0b7e010796135ba3ebee",
+    "src/mcmillan.py": "2de2fc08490e088fc41f46744ace8ca3ecaa569ad5542412af7a51a1c53d3f39",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/vertical_refit.py": "746d6264064c5ac94ec9d83d247aa6bfe170b9ebdb297ac24be40530edde0a55"
+  },
+  "output_sha256": {
+    "results/0014-refit/blocks.csv": "0aacc2d5225cbc10fdda25961cd97c426d78869e1e52c2a3faf8b1135155f270",
+    "results/0014-refit/checks.csv": "510648909ad52a4e3bc216c124bc0d9335fa56631fe9010eb562b9f8b6c1f65c",
+    "results/0014-refit/diagnostics.csv": "261fc3133c460cc37c08486d762d1b93b87639dfa67330d05e5ea9b8ab00dfe3",
+    "results/0014-refit/direct.csv": "b364a793d5689df91f7d55d41780b426afc5c0d9f19f1aaab41065464df6db13",
+    "results/0014-refit/frozen_draws.csv": "44f4b06e47d9c05f58095c2158945331f1c9a9813fbe2688984f31991ebffc74",
+    "results/0014-refit/summaries.csv": "02aa0fd9d75b3e00d530c2eaeb29d055b62327bbad14aeace43b266c8ccef081"
+  },
+  "python": "3.14.3",
+  "seed": 260014
+}
