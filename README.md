@@ -43,7 +43,13 @@ The frequency is less robust. For 512 draws from [McMillan’s joint mass and So
 
 We then [refit the vertical mass distribution](research/logs/0014-refit.md) using stellar and gas censuses, Solar motion, the rotation curve and Gaia’s phase spiral. Four profiles overlap the withheld gravity and density estimates. Their median periods range from **26.59 to 27.55 Myr**, but only **24–34%** of the weight in each model lies in 26–27 Myr. The [predicted ranges](results/0014-refit/census_predictions.png) span several million years. The reference value of 26.46 Myr is possible and remains poorly constrained.
 
-With smooth stellar layers, the median share of the sideband amplitude attributed to gas exceeds 97% in both gas models. Changing the vertical gas profile roughly doubles the median amplitude from 0.36% to 0.73% of mean compression. The cold gas distribution and the Galaxy’s radial forces both matter for the strength of the tide. Its phase coherence in a changing Galaxy remains unknown. [Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the mixed component modulates comet arrivals, terrestrial impacts or extinction risk remains open.
+With smooth stellar layers, the median share of the sideband amplitude attributed to gas exceeds 97% in both gas models. Changing the vertical gas profile roughly doubles the median amplitude from 0.36% to 0.73% of mean compression. The cold gas distribution and the Galaxy’s radial forces both matter for the strength of the tide.
+
+## Can we predict the phase over 250–500 Myr?
+
+Even if all models begin in phase, uncertainty in their frequencies largely erases a shared timing prediction by 250 Myr. In [paired simulations with a rotating bar and a tilting Galactic plane](research/logs/0015-coherence.md), we also compared each trajectory with its own static counterpart. Across four mass profiles, **18–30%** of the weighted tidal estimates stayed within one eighth of a cycle of that static prediction at 250 Myr. At 500 Myr the range fell to **8–18%**.
+
+The [phase estimates](results/0015-coherence/coherence.png) depend on the measurement window and on how the moving plane is modelled. A [controlled experiment](research/logs/0015-coherence.md#can-a-moving-oscillation-centre-bias-the-crossing-clock) showed that crossing times can shift even when the vertical oscillation keeps its phase. The physical coherence time remains unresolved. [Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the mixed component modulates comet arrivals, terrestrial impacts or extinction risk remains open.
 
 ## Research documentation
 
@@ -63,6 +69,7 @@ With smooth stellar layers, the median share of the sideband amplitude attribute
 | [Vertical force profiles](research/logs/0012-profile.md) | Holding midplane and integrated vertical curvature fixed, two local profiles at L = 400 pc differ roughly 48-fold in their own sideband amplitudes. The higher harmonics are sensitive to how the model represents the plane. |
 | [Mass components and uncertainty](research/logs/0013-components.md) | A weak sideband persists under profile changes. The dominant source shifts from thin stars to gas when the stellar cusp is smoothed. Only 134 of 512 native model draws give periods of 26–27 Myr. |
 | [Galactic mass refits](research/logs/0014-refit.md) | The four primary models allow a broad range of periods. Withholding the spiral constraint reduces the weight in 26–27 Myr to 15–20% in the three stellar fits. |
+| [Phase coherence](research/logs/0015-coherence.md) | No perturbed family meets both phase criteria. The bar-only simulations retain much more orbital timing agreement than direct tidal phase agreement. |
 
 </details>
 
@@ -89,11 +96,17 @@ python -m experiments.0014-refit.census
 python -m experiments.0014-refit.run
 python -m experiments.0014-refit.audit
 python -m experiments.0014-refit.verify
+python -m experiments.0015-coherence.run
+python -m experiments.0015-coherence.audit
+python -m experiments.0015-coherence.proxies
+python -m experiments.0015-coherence.audit --verify
 ```
 
 The [512 derived McMillan draws](data/processed/galactic/mcmillan-draws.csv) are included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [0013](research/logs/0013-components.md) for the source download, the short pilot and optional direct galpy validation.
 
 For [0014](research/logs/0014-refit.md), the published [astronomical summaries](data/manifests/vertical-refit.json) and frozen samples are included. The census step accounts for the substellar mass range of the Gaia estimate. The audit applies the resulting weights to the stored trajectories. Run the final verification command alone to check the archived calculation offline.
+
+For [0015](research/logs/0015-coherence.md), start with `python -m experiments.0015-coherence.run --pilot` to check 17 states without replacing the archived outputs. The full calculation uses the frozen 0014 inputs. Run `python -m experiments.0015-coherence.audit --verify` alone to check the stored results.
 
 The [gravitational field tables](data/processed/galactic/) are included. The verifier checks available inputs and reports missing local historical downloads. No raw fossil data or live network is needed for the astronomical calculations after installation. Results regenerate in place, so use a clean checkout for repeats. Runtime and revision fields change. Compare metrics and numerical errors.
 
