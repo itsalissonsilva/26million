@@ -1,0 +1,47 @@
+{
+  "controls": 51,
+  "draws": 2049,
+  "max_R": 11.304952041791488,
+  "max_condition": 170.7846730187941,
+  "max_errors": {
+    "angular": 1.2212453270876722e-14,
+    "energy": 1.9366767428422397e-06,
+    "grid_amp_pct": 0.0019107752403622058,
+    "grid_clock": 2.1270459882316572e-06,
+    "grid_phase": 0.00015143880121770703,
+    "jacobi": 1.9971646136089637e-06,
+    "step_amp_pct": 0.0006010058822036868,
+    "step_clock": 9.572314082717526e-05,
+    "step_phase": 0.00018268684617162023
+  },
+  "max_relative_pc": 275.00795440956085,
+  "max_z_pc": 2155.6452834126903,
+  "min_R": 7.582999643295959,
+  "min_static_recovery": 0.9959720067636262,
+  "strong_families": {
+    "fixed": {
+      "bar": 0,
+      "both": 0,
+      "constant": 0,
+      "fading": 0,
+      "fast": 0,
+      "reverse": 0,
+      "static": 0,
+      "strong": 0,
+      "tilt": 0
+    },
+    "paired": {
+      "bar": 0,
+      "both": 0,
+      "constant": 0,
+      "fading": 0,
+      "fast": 0,
+      "reverse": 0,
+      "static": 4,
+      "strong": 0,
+      "tilt": 0
+    }
+  },
+  "trajectories": 18441,
+  "unbracketed": 0
+}

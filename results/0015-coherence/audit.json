@@ -1,0 +1,50 @@
+{
+  "command": "python -m experiments.0015-coherence.audit",
+  "commit": "7696edd900f78c5bcc6edfdedb0c03accf9f6b30",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.64.0",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "diagnostics": {
+    "combinations": 72,
+    "max_height_error_kpc": 9.431474351506708e-11,
+    "max_normal_error": 1.0990687526746257e-13,
+    "rows": 36882,
+    "static_offset_scale_pc": 26.56599378745465,
+    "tilt_acceleration_kpc_myr2": 0.00012556789572961923
+  },
+  "elapsed_seconds": 16.081580499994743,
+  "finished_utc": "2026-12-14T04:16:20.158320+00:00",
+  "sha256": {
+    "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
+    "configs/0015-coherence.json": "06af8ab91653aa92ad215429ab326ab64348a4116035c744bc4d20ada0fd599f",
+    "experiments/0015-coherence/audit.py": "3c415038d162c65b4e98898573539bd7cc6808489c31560e1fbeee6898a029ec",
+    "research/logs/0015-audit-plan.md": "cf2fc45c875e9ff4f4d7f7086d58081c946009a295ef92ba0d5952f340f37f80",
+    "results/0013-components/reference.csv": "7d7d91af14b92634dd36341de34eb492e781cbce7eb9dd197298a9eca3a547d5",
+    "results/0014-refit/census_weights.csv": "9e18c18ee35ea3ae007f410afada0da33c8c3645d21bb4258f4013ceb83c466b",
+    "results/0014-refit/orbits.csv": "b1071b2ca3feed4829f974e7adcf484f57bacba7ca5f61bbabf32e12c6332e39",
+    "results/0015-coherence/agreement.csv": "be0dd904146b8974483161d20273e6c5a46f9fa8d2a78ad28c609ad7a43427e0",
+    "results/0015-coherence/blocks.csv.gz": "dae9dfaddb0fa8755d84c9138583cc088e87be4beec454f52e89738e788bec64",
+    "results/0015-coherence/coherence.png": "73d5e224e3df95e204df162c56d9f1260b7ba0a9e4579f09432ca0fd609c4b6e",
+    "results/0015-coherence/controls.csv": "2e52f24391e65b79035f517f88cf47e86400b4e3f044591881b3bf971eaf44da",
+    "results/0015-coherence/curves.csv": "048dd7d26cf12bf124678ecb3aa92d7e57e1a62a4e525b4f713e48f539a6ed54",
+    "results/0015-coherence/decisions.csv": "de3515683e817e8c4db8be4354e194b763b996018a06e3dd2593006d77722b27",
+    "results/0015-coherence/draws.csv": "cf75abd98dc88a2a6e43fe5ed48bfa147ba954960f89e662feadd6e3bffdd2f8",
+    "results/0015-coherence/endpoints.csv.gz": "8b3db0d519766d593b3d3f87d12f7a324ed2470822062a14b59ab1021305c3c1",
+    "results/0015-coherence/intervals.csv": "3d23cf119013f4c4593a81c062c247dcbe6d56dd3a28ccb5bc66bdbedee3deaa",
+    "results/0015-coherence/manifest.json": "6ffcf73af590e5aeb7a6c3b893ee93f89c7aa253d0ca0b47553cc2432295e247",
+    "results/0015-coherence/metrics.json": "4027623014abf9eddcfd4028f0c8aad0eab46be3bfc7563d3e02534fb3e5b8b6",
+    "results/0015-coherence/reference.csv.gz": "d293fac214eab913d66f2edce7517b1c333911aeb10562562a55d24bc72e7832",
+    "results/0015-coherence/reference.png": "91f51b8a360eb5608bd02aa869c3dcd02343dffdda32069019ea65551ce32b50",
+    "results/0015-coherence/reference_phases.csv": "15f8589705e6221b27c39ee054c41ec61f8fff7fbe963c3e697ce04f5224ede0",
+    "results/0015-coherence/retention.png": "a171be60de5fd96d11c44b79b9e177d4539329f12aff3f866c64651c0ef270ec",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/phase_coherence.py": "be6065d2a791b48348b6b59176ac93e6c29a6f0109c48f404e62d0586c8882dd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/vertical_refit.py": "746d6264064c5ac94ec9d83d247aa6bfe170b9ebdb297ac24be40530edde0a55"
+  }
+}
