@@ -1,0 +1,18 @@
+{
+  "seed": 260015,
+  "refit": "configs/0014-refit.json",
+  "archive": "results/0014-refit",
+  "families": ["exp","core","sech","sech_gas"],
+  "scenarios": ["static","bar","tilt","both","constant","fast","strong","reverse","fading"],
+  "step_myr": 0.25, "padding_myr": 200, "max_lag_myr": 500,
+  "windows_myr": [250,350], "lags_myr": [250,500], "spacing_myr": 25,
+  "nuisance_z_R": [[0,1],[0,2],[0,3],[2,-1],[2,0],[2,1],[2,2],[4,-2],[4,0],[4,1],[6,-1],[6,0]],
+  "bar": {
+    "angle_deg": [27,2], "speed": [35.5,0.8], "slowing": [4.5,1.4],
+    "fast_speed": [41,3], "radial_fraction": 0.01, "strong_fraction": 0.015
+  },
+  "tilt": {"rate": [0.24,0.04], "fade_myr": 200},
+  "tests": {"phase_cycles": 0.125, "resultant": 0.8, "fraction": 0.8,
+            "weak_relative_to_archive": 0.25, "step_delta_cycles": 0.01,
+            "jacobi": 0.00001, "min_radius": 5.0}
+}
