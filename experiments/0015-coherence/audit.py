@@ -12,6 +12,44 @@ from src.records import Run, digest, read_json, write_json
 KEYS = ["fit", "block", "draw", "proposal"]
 
 
+def reference_figure(root, traces, curves):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    fig, axs = plt.subplots(3, 1, figsize=(10, 7.6), sharex=True)
+    sub = traces[traces.t_myr.between(0, 500)]
+    static, both = (sub[sub.scenario == name] for name in ("static", "both"))
+    t = both.t_myr
+    grey, blue, orange = "#536376", "#276095", "#ad4f27"
+    axs[0].plot(t, both.z*1000, color=blue, label="Solar height in the present frame", lw=1.8)
+    axs[0].plot(t, 1000*both.y*np.tan(both.inclination), "--", color=orange,
+                label="Moving plane at the Sun’s position", lw=1.6)
+    axs[1].plot(t, static.h.to_numpy()*1000, color=grey, label="Static", lw=1.3)
+    axs[1].plot(t, both.h*1000, color=orange, label="Bar and tilt", lw=1.7)
+    g = curves[(curves.fit == "reference") & (curves.scenario == "both")]
+    for k, marker, color, name in [("paired", "o", orange, "Tidal regression"),
+                                   ("clock", "s", blue, "Crossings and radial extrema")]:
+        axs[2].scatter(g.lag, g[k+"_direction"], marker=marker, color=color, s=24, label=name)
+    axs[2].axhspan(-.125, .125, color="#e4ecf3", zorder=-1)
+    axs[2].set_ylim(-.54, .54)
+    for ax, label in zip(axs, ["Inertial z (pc)", "Disk height (pc)", "Paired shift (cycles)"]):
+        ax.set_ylabel(label, fontsize=10)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.legend(loc="lower left", bbox_to_anchor=(0, 1.), ncol=2, frameon=False, fontsize=9)
+        ax.axhline(0., lw=.65, color="#9098a4", zorder=-1)
+    axs[2].set_xlim(0, 500)
+    axs[2].set_xlabel("Lookback time (Myr)")
+    fig.suptitle("The Sun follows the tilting disk in the reference model", x=.04, y=.978,
+                 ha="left", fontsize=15)
+    fig.subplots_adjust(left=.119, right=.965, top=.865, bottom=.135, hspace=.51)
+    fig.text(.04, .035, "One prescribed history. Shading marks ±1/8 cycle. "
+             "Phase shifts wrap at ±1/2 cycle. The tidal estimates use centred 250 Myr windows.",
+             fontsize=9)
+    fig.savefig(root/"reference.png", dpi=160)
+    plt.close(fig)
+
+
 def diagnostics(run, paths):
     root, cfg = run.folder, run.config
     paths.extend(["experiments/0015-coherence/audit.py", "research/logs/0015-audit-plan.md",
@@ -80,6 +118,8 @@ def diagnostics(run, paths):
     np.testing.assert_allclose(h, traces.h, atol=1.e-9)
     np.testing.assert_allclose(K, traces.normal, atol=1.e-11)
     np.testing.assert_allclose(traces.K, -traces.Tzz, atol=1.e-12)
+    if "--verify" not in sys.argv:
+        reference_figure(root, traces, curves)
     refpath = "results/0013-components/reference.csv"
     paths.append(refpath)
     ref = pd.read_csv(refpath).query("case == 'native'").iloc[0]
