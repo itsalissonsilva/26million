@@ -3,7 +3,7 @@ import pytest
 
 from src.mcmillan import Grid
 from src.moving_galaxy import C, force, integrate, orientation, parameters, scenario
-from src.phase_coherence import circular, clock, operator, phase, project, wrap
+from src.phase_coherence import circular, clock, contrast, operator, phase, project, wrap
 from src.records import read_json
 from src.tidal_components import Interpolator, evolve
 from src.tides import Bar
@@ -87,3 +87,28 @@ def test_synthetic_leakage_and_direction():
     R, mu, p = circular(np.array([[.125, .25], [.125, -.25]]), np.ones((2, 1)), .125)
     np.testing.assert_allclose(R, [1., 0.], atol=1.e-12)
     np.testing.assert_allclose(p, [1., 0.])
+
+
+def test_detuning_and_changed_phase_are_distinct():
+    lags = np.arange(0, 501, 25)
+    fz, fr = .011, .006
+    mix = 4*fz-fr
+    def history(shift):
+        z = np.exp(2j*np.pi*(shift+.13))
+        return dict(c=z, wide=z, normal=z, clock=mix*lags+shift, nr=lags*0, nz=lags*0)
+    control = history(0.*lags)
+    shift = .0007*lags
+    d = contrast(history(shift), control, dict(fz=fz, fR=fr, phase_rad=.13*2*np.pi,
+                                                amp_pct=1.), CFG, mix+.001)
+    np.testing.assert_allclose(d["paired"], shift, atol=1.e-12)
+    np.testing.assert_allclose(d["fixed"], shift-.001*lags, atol=1.e-12)
+    np.testing.assert_allclose(d["clock_fixed"], d["fixed"], atol=1.e-12)
+    np.testing.assert_allclose(d["clock"], d["paired"], atol=1.e-12)
+    np.testing.assert_allclose(d["static_error"], 0., atol=1.e-12)
+
+
+def test_missing_phase_is_not_retained():
+    d = np.array([[0., np.nan], [0., .01]])
+    R, _, frac = circular(d, np.array([[.7], [.3]]), .125)
+    np.testing.assert_allclose(R, 1.)
+    np.testing.assert_allclose(frac, [1., .3])
