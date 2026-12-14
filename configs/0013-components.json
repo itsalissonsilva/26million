@@ -1,0 +1,42 @@
+{
+  "seed": 260013,
+  "draws": 512,
+  "length_myr": 4000,
+  "step_myr": 0.25,
+  "readout_myr": 1,
+  "reference_orbit": "configs/0008-galactic-orbits.json",
+  "baseline": "results/0011-sideband/diagnostics.csv",
+  "samples": "data/processed/galactic/mcmillan-draws.csv",
+  "provenance": "data/manifests/mcmillan.json",
+  "z_pc_range": [5, 25],
+  "grid_kpc": {
+    "R": [5, 14, 91],
+    "z": [0, 0.4, 41]
+  },
+  "reference": {
+    "thin": [896, 2.5, 0.3, 0],
+    "thick": [183, 3.02, 0.9, 0],
+    "HI": [53.1, 7, 0.085, 4],
+    "H2": [2180, 1.5, 0.045, 12],
+    "bulge": 98.4,
+    "halo": 0.00854,
+    "rh": 19.6
+  },
+  "G_pc": 0.004302,
+  "ro_kpc": 8.21,
+  "heights_pc": [25, 50, 100, 200, 400, 1100],
+  "radii_kpc": [7, 8, 9, 10],
+  "profiles": ["native", "stars", "stars_rms", "gas", "both"],
+  "gas_factors": [0.7, 1.3],
+  "observables": {
+    "rho0": [0.102, 0.01],
+    "phi400": [301.8, 6],
+    "kz1100": [71, 6]
+  },
+  "validation": {
+    "grid_kpc2_s2": 0.01,
+    "period_myr": 0.01,
+    "amplitude": 0.00001,
+    "relative_closure": 1e-9
+  }
+}
