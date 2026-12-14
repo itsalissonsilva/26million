@@ -1,0 +1,20 @@
+{
+  "amplitude_error": 6.325937516871161e-11,
+  "basis_amplitude": 2.4498144910803377e-05,
+  "basis_period_myr": 0.01998920554469663,
+  "draws": 512,
+  "grid_amplitude": 6.86310451451181e-07,
+  "grid_period_myr": 1.959522393235602e-07,
+  "max_closure": 1.5960409427884882e-12,
+  "max_de": 2.13941918206543e-06,
+  "max_dl": 4.1744385725905886e-14,
+  "max_grid_difference": 3.2014213502407074e-10,
+  "max_power_error": 2.810813755227028e-12,
+  "period_error": 4.1602277178753866e-12,
+  "step_amplitude": 1.0580025331420606e-06,
+  "step_period_myr": 7.019851559064705e-05,
+  "withheld_force_errors": [
+    6.367817026350554e-11,
+    2.769772404436056e-07
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "command": "python -m experiments.0013-components.run",
+  "commit": "bcf55a9740d3aac1b89a9b1e410d3ca3c8292352",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.64.0",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 255.527,
+  "finished_utc": "2026-12-14T02:23:48.305856+00:00",
+  "input_and_code_sha256": {
+    "configs/0008-galactic-orbits.json": "272e659bf3f8292356ec3ce5d5e734ab3a8696f4b5011571a33665c3df25eb66",
+    "configs/0013-components.json": "211e3ba4daf9a088ed565e62d29f61653827f39d8b07df4d471310541bc3a839",
+    "data/manifests/mcmillan.json": "93b2a356ee226af6c1951cb444c24718156130d8ca44cf321768318f3935d97e",
+    "data/processed/galactic/McMillan17.json": "a1f7e1838929a48ac1207014f6339554816cd43963b77a7d47534ce2d8a716e0",
+    "data/processed/galactic/McMillan17.npz": "2dceb625a6a1aa70ad76c5dc0987599b546b1f093b9099e9f31760c67af7aacf",
+    "data/processed/galactic/mcmillan-draws.csv": "f04b5a20fe970fbb7f483cf06b3ba589a754782c224f43d5ad7cc56feeefbc84",
+    "experiments/0013-components/figures.py": "6a5be5a34b1506d523d22da1b5b8e770bab7455d2815403acfa0eb0ba3f64880",
+    "experiments/0013-components/prepare.py": "f5e56118f2bb48974c6b58f6c6f972f2f235d39f2bdb0d3482c781286f4bf2e7",
+    "experiments/0013-components/run.py": "9195882b2a797e023447f53246e6290c33f298d234253cc47604be2c7e47cc3d",
+    "results/0011-sideband/diagnostics.csv": "992520c2c620fb3e4abda5c85fcc3c52a17b3d6ab3695797d5f2d540736b973e",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/mcmillan.py": "2de2fc08490e088fc41f46744ace8ca3ecaa569ad5542412af7a51a1c53d3f39",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/tidal_components.py": "992b8c0cc81a2ba1a5d38d32b38e8be8fbd21ef208ec74d688749bd44e8c2373",
+    "src/tides.py": "0c0b633d24bffd6feb53381723bdd6c0cc82687fa37bb1df06a4d71265d3259a"
+  },
+  "python": "3.14.3",
+  "seed": 260013
+}
