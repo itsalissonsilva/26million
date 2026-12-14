@@ -1,6 +1,6 @@
 # Research log index
 
-All entries below were opened on 2026-12-12 UTC. Plans preserve the choices made before each run. Lettered entries are separately scoped follow-ups. Use the [template](TEMPLATE.md) for new work. Append dated corrections to completed records.
+Entries through 0012 were opened on 2026-12-12 UTC. Investigation 0013 was opened on 2026-12-14 UTC. Plans preserve the choices made before each run. Lettered entries are separately scoped follow-ups. Use the [template](TEMPLATE.md) for new work. Append dated corrections to completed records.
 
 | Log | Question | Status and scope | Prior plan |
 | --- | --- | --- | --- |
@@ -20,5 +20,6 @@ All entries below were opened on 2026-12-12 UTC. Plans preserve the choices made
 | [0010](0010-comets.md) | How much modulation survives one comet orbit? | Completed analytical response and selected direct checks | [Plan](0010-plan.md) |
 | [0011](0011-sideband.md) | Does radial motion mix with the fourth vertical harmonic? | Completed exploratory frequency and control tests | [Plan](0011-plan.md) |
 | [0012](0012-profile.md) | Does disk profile shape determine sideband amplitude? | Completed matched-field comparison | [Plan](0012-plan.md) |
+| [0013](0013-components.md) | Which masses and assumptions produce the lower sideband? | Completed six-component decomposition, correlated uncertainty propagation and smoother disks | [Plan](0013-plan.md) |
 
-Next unused number is 0013. [State](../../STATE.md) · [Roadmap](../../ROADMAP.md) · [Claims](../../FINDINGS.md) · [Mechanisms](../../MECHANISMS.md)
+Next unused number is 0014. [State](../../STATE.md) · [Roadmap](../../ROADMAP.md) · [Claims](../../FINDINGS.md) · [Mechanisms](../../MECHANISMS.md)

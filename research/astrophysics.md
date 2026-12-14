@@ -12,6 +12,12 @@
 
 **Model comparison.** [Bovy (2015)](https://doi.org/10.1088/0067-0049/216/2/29) provides the galpy framework and compact MWPotential2014. [McMillan (2017)](https://doi.org/10.1093/mnras/stw2759) includes separate stellar and gas components. [Cautun et al. (2020)](https://doi.org/10.1093/mnras/staa1017) include halo contraction. They reuse some structural assumptions. Their spread is a systematic diagnostic, not three independent observations. The [galpy implementation](https://docs.galpy.org/en/v1.12.1/tutorials/potentials/milky_way_potentials.html) assigns native scales to the latter two. Retain those normalizations. For an older field, imposing the measured inertial velocity can change the guiding radius substantially. A circular Solar orbit at each chosen model's natural speed would answer a different question.
 
+## The vertical tide after 0013
+
+The [component calculation](logs/0013-components.md) separates the origin of a line in the gravitational field from its ultimate cause. All six components sample the same Solar orbit. A small direct halo contribution to the line is compatible with a large halo contribution to the frequencies of that orbit. Likewise, the nearly aligned stellar and gas phases share a dynamical origin. They cannot be counted as independent evidence of periodic forcing.
+
+[McMillan's original chain](https://doi.org/10.5281/zenodo.6219842) broadens the distribution over periods but leaves the assumed vertical shapes fixed. Replacing the stellar cusp with smooth layers makes the already smooth gas disks the leading contributors to the lower sideband. The [comparison with local measurements](../results/0013-components/uncertainty.png) illustrates a further distinction. A column and central density do not uniquely specify the restoring force throughout the orbit. [Hipparcos tracer dynamics](https://doi.org/10.1046/j.1365-8711.2000.02905.x) and [Gaia phase spirals](https://doi.org/10.1051/0004-6361/202141466) probe different aspects of the potential. They motivate a joint vertical fit with measured densities and forces over several heights before a physical amplitude can be assigned to the Solar System.
+
 ## Quantitative inventory
 
 Values below are published measurements, explicit model scales or test scenarios. Amplitudes refer to the stated variable. Where no amplitude is determined, the table names the physical quantity still needed. Intervals between transient events are not treated as oscillations.

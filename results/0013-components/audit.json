@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "both": {
+      "all_pairs_positive": 469,
+      "both": 23,
+      "density": 410,
+      "n": 512,
+      "overlap_and_band": 4,
+      "spiral": 23
+    },
+    "gas": {
+      "all_pairs_positive": 484,
+      "both": 97,
+      "density": 410,
+      "n": 512,
+      "overlap_and_band": 51,
+      "spiral": 97
+    },
+    "mass_only": {
+      "all_pairs_positive": 476,
+      "both": 120,
+      "density": 421,
+      "n": 512,
+      "overlap_and_band": 13,
+      "spiral": 120
+    },
+    "native": {
+      "all_pairs_positive": 490,
+      "both": 112,
+      "density": 410,
+      "n": 512,
+      "overlap_and_band": 59,
+      "spiral": 112
+    },
+    "stars": {
+      "all_pairs_positive": 469,
+      "both": 24,
+      "density": 410,
+      "n": 512,
+      "overlap_and_band": 5,
+      "spiral": 24
+    },
+    "stars_rms": {
+      "all_pairs_positive": 484,
+      "both": 228,
+      "density": 496,
+      "n": 512,
+      "overlap_and_band": 0,
+      "spiral": 228
+    }
+  },
+  "input_sha256": {
+    "draw_components.csv.gz": "3baa8890a771122bc39ae18eedaa92b5856477347f4f43aa5909bd094fa19daa",
+    "draw_interference.csv.gz": "031e4475317e55e0768bb1d9d894bf37d80159b3b370c155b38231ccd8b5d600",
+    "ensemble.csv.gz": "0bc8cb2caa548dc021f43d56a6dc6562c03aff4be98dd08e2a4562383d0ac23b"
+  },
+  "max_complex_error": 7.203166878303583e-14,
+  "max_relative_power_error": 1.0971890063160572e-11
+}

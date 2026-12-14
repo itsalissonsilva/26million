@@ -35,20 +35,20 @@ Our reference orbit in the [McMillan (2017) potential](https://doi.org/10.1093/m
 
 *Dotted lines mark [periods derived from each reference orbit](results/0011-sideband/diagnostics.csv). Shading marks 26–27 Myr. Reducing radial motion (orange) weakens the sideband but also changes the guiding radius. The 4 Gyr integrations resolve frequencies in static potentials. They cannot establish phase coherence in the evolving Galaxy.*
 
-## What remains open?
+## Which mass components supply the tide?
 
-In a separate [1 Gyr ensemble](results/0011-sideband/metrics.json), varying the Sun’s initial position and velocity in a fixed McMillan17 potential gave predicted periods of 25.61–27.60 Myr (5th–95th percentiles). The amplitude is especially sensitive to disk structure. In a [controlled local model](research/logs/0012-profile.md), an exponential cusp yielded about 48 times the sideband amplitude of a smooth profile. Both had the same 400 pc scale, midplane curvature and height-integrated curvature.
+In the [six-component calculation](research/logs/0013-components.md), the thin stellar disk supplies **55.7%** of the reference line’s projected amplitude. Atomic and molecular gas together supply **41.8%**. The components reinforce one another. Their combined line power is 2.51 times the sum of their separate powers.
 
-Which mass components generate the signal? Decomposing $K(t)=\sum_i K_i(t)$ along a common orbit and comparing complex Fourier coefficients can show which stellar, gas, bulge and halo contributions reinforce or cancel one another. We still need to propagate McMillan’s correlated parameter uncertainties through both the orbit and the tidal spectrum, test smoother stellar and gas profiles and measure long-term phase drift.
+The frequency is less robust. For 512 draws from [McMillan’s joint mass and Solar motion chain](https://doi.org/10.5281/zenodo.6219842) with a separate Solar height distribution, the median period is **25.78 Myr** (5th–95th percentiles 23.95–28.18 Myr). The median amplitude is 0.609% of mean compression. Replacing the exponential stellar disks with smooth profiles weakens the line in every paired draw. The median period shifts to 24.80 Myr when preserving central density or 28.42 Myr when preserving rms height.
 
-[Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the 26.46 Myr component modulates the influx of Oort cloud comets, terrestrial impact rates or extinction risk remains unknown.
+The [comparison with astronomical measurements](results/0013-components/uncertainty.png) shows why the choice of vertical profile matters. The alternatives still need a joint fit. Phase coherence in a changing Galaxy remains unknown. [Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the mixed component modulates comet arrivals, terrestrial impacts or extinction risk remains open.
 
 ## Research documentation
 
 [Research state](STATE.md) · [Mechanisms](MECHANISMS.md) · [Claim ledger](FINDINGS.md) · [Research logs](research/logs/INDEX.md) · [Roadmap](ROADMAP.md) · [Astrophysics review](research/astrophysics.md) · [Bibliography](research/astrophysics.bib)
 
 <details>
-<summary>Detailed astrophysical results and research logs · 12 December 2026</summary>
+<summary>Detailed astrophysical results and research logs</summary>
 
 | Investigation | Main result |
 | --- | --- |
@@ -59,6 +59,7 @@ Which mass components generate the signal? Decomposing $K(t)=\sum_i K_i(t)$ alon
 | [Comet response](research/logs/0010-comets.md) | A first-order torque calculation works well for the selected 10,000 au orbit. Its error reaches 15% for the 50,000 au example. Population flux and impact probability are unmeasured. |
 | [Frequency mixing](research/logs/0011-sideband.md) | The exploratory combination 4fz − fR gives 26.46 Myr in the McMillan17 reference with amplitude 0.80% of mean vertical compression. Cautun20 gives 27.31 Myr and MWPotential2014 gives 31.17. |
 | [Vertical force profiles](research/logs/0012-profile.md) | Holding midplane and integrated vertical curvature fixed, two local profiles at L = 400 pc differ roughly 48-fold in their own sideband amplitudes. The higher harmonics are sensitive to how the model represents the plane. |
+| [Mass components and uncertainty](research/logs/0013-components.md) | A weak sideband persists under profile changes. The dominant source shifts from thin stars to gas when the stellar cusp is smoothed. Only 134 of 512 native model draws give periods of 26–27 Myr. |
 
 </details>
 
@@ -77,7 +78,12 @@ python -m experiments.0009-tides.run
 python -m experiments.0010-comet-response.run
 python -m experiments.0011-sideband.run
 python -m experiments.0012-profile.run
+python -m pip install -e ".[dynamics]"
+python -m experiments.0013-components.run
+python -m experiments.0013-components.audit
 ```
+
+The [512 derived McMillan draws](data/processed/galactic/mcmillan-draws.csv) are included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [0013](research/logs/0013-components.md) for the source download, the short pilot and optional direct galpy validation.
 
 The [gravitational field tables](data/processed/galactic/) are included. The verifier checks available inputs and reports missing local historical downloads. No raw fossil data or live network is needed for the astronomical calculations after installation. Results regenerate in place, so use a clean checkout for repeats. Runtime and revision fields change. Compare metrics and numerical errors.
 
