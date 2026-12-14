@@ -1,0 +1,59 @@
+{
+  "amplitude_pc": 110.118243275,
+  "combinations": 1024,
+  "command": "python -m experiments.0015-coherence.proxies",
+  "commit": "4fca6192778cb645b9d99f8adf6ddeb6ac530d7f",
+  "dependencies": {
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 1.8298764999999548,
+  "finished_utc": "2026-12-14T04:20:55.467969+00:00",
+  "max_cadence_error": 0.0001485317703480149,
+  "offset_pc": 26.56599378745465,
+  "seed": null,
+  "sha256": {
+    "configs/0015-coherence.json": "06af8ab91653aa92ad215429ab326ab64348a4116035c744bc4d20ada0fd599f",
+    "experiments/0015-coherence/proxies.py": "abf72a58f80ce78347adc35958f9483c8778a6c098d3ccdb0a41f6b8ab92f78f",
+    "research/logs/0015-proxy-plan.md": "ea432b33d0b6febcb80a969daf272db5ffdf9a34cdbb7d9f8d6d2a68dbeadd3b",
+    "results/0013-components/reference.csv": "7d7d91af14b92634dd36341de34eb492e781cbce7eb9dd197298a9eca3a547d5",
+    "results/0015-coherence/audit.json": "3bdf5eb44a156147eda1aae36267a39192278a18b5ca8e2cabc5b9409e64f058",
+    "results/0015-coherence/proxy_reference.csv": "8787b1649e02cb8b997e1c35b8928b4bfc1466433267d06652536cd7407c823e",
+    "results/0015-coherence/reference.csv.gz": "d293fac214eab913d66f2edce7517b1c333911aeb10562562a55d24bc72e7832",
+    "results/0015-coherence/reference_phases.csv": "15f8589705e6221b27c39ee054c41ec61f8fff7fbe963c3e697ce04f5224ede0",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/phase_coherence.py": "be6065d2a791b48348b6b59176ac93e6c29a6f0109c48f404e62d0586c8882dd",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b"
+  },
+  "synthetic": [
+    {
+      "lag": 250,
+      "median": 0.16857015904689288,
+      "method": "crossing",
+      "p95": 0.24012058981124956,
+      "within": 0.337890625
+    },
+    {
+      "lag": 500,
+      "median": 0.004251574433762784,
+      "method": "crossing",
+      "p95": 0.009446608042711802,
+      "within": 1.0
+    },
+    {
+      "lag": 250,
+      "median": 0.07607838975931713,
+      "method": "extrema",
+      "p95": 0.10884587642135565,
+      "within": 1.0
+    },
+    {
+      "lag": 500,
+      "median": 0.0019299722303820488,
+      "method": "extrema",
+      "p95": 0.003985715973719727,
+      "within": 1.0
+    }
+  ]
+}

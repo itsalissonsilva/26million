@@ -1,6 +1,6 @@
 {
   "command": "python -m experiments.0015-coherence.audit",
-  "commit": "7696edd900f78c5bcc6edfdedb0c03accf9f6b30",
+  "commit": "4fca6192778cb645b9d99f8adf6ddeb6ac530d7f",
   "dependencies": {
     "llvmlite": "0.46.0",
     "matplotlib": "3.10.8",
@@ -17,12 +17,12 @@
     "static_offset_scale_pc": 26.56599378745465,
     "tilt_acceleration_kpc_myr2": 0.00012556789572961923
   },
-  "elapsed_seconds": 16.081580499994743,
-  "finished_utc": "2026-12-14T04:16:20.158320+00:00",
+  "elapsed_seconds": 10.187492899996869,
+  "finished_utc": "2026-12-14T04:20:35.560086+00:00",
   "sha256": {
     "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
     "configs/0015-coherence.json": "06af8ab91653aa92ad215429ab326ab64348a4116035c744bc4d20ada0fd599f",
-    "experiments/0015-coherence/audit.py": "3c415038d162c65b4e98898573539bd7cc6808489c31560e1fbeee6898a029ec",
+    "experiments/0015-coherence/audit.py": "5972d037aa87d752bce032d32d8af88bde5496503ae0e60d38872112d4f36a01",
     "research/logs/0015-audit-plan.md": "cf2fc45c875e9ff4f4d7f7086d58081c946009a295ef92ba0d5952f340f37f80",
     "results/0013-components/reference.csv": "7d7d91af14b92634dd36341de34eb492e781cbce7eb9dd197298a9eca3a547d5",
     "results/0014-refit/census_weights.csv": "9e18c18ee35ea3ae007f410afada0da33c8c3645d21bb4258f4013ceb83c466b",
