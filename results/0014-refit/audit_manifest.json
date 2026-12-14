@@ -1,0 +1,37 @@
+{
+  "command": "python -m experiments.0014-refit.audit",
+  "commit": "66ca7bcf84fddff0b853cc2b79bb6d863a8563e0",
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 9.286430699998164,
+  "finished_utc": "2026-12-14T03:30:42.412462+00:00",
+  "input_and_code_sha256": {
+    "configs/0013-components.json": "211e3ba4daf9a088ed565e62d29f61653827f39d8b07df4d471310541bc3a839",
+    "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
+    "experiments/0014-refit/audit.py": "12584bbfb755c3d86ec2948d3c713c9e1f898f2864ec247f5de263fd2ee159f1",
+    "research/logs/0014-audit-plan.md": "254e144bcc494cc84d36253ee85559f77c259e8ee0cd0a2fb6ba6aaac207ecb2",
+    "results/0014-refit/census_checks.csv": "47fb1293fcdafc12d652a6ac87da29167b48eef0e2030807cd8e2900bfe997b0",
+    "results/0014-refit/census_diagnostics.csv": "444c4a07e3226cf7307b02c4a906b0d3dd2107c87447b5a25fbdab5798feb4f0",
+    "results/0014-refit/census_manifest.json": "2b8ca30dce171f8cd629501921892d1b11e2d4cb185d4a7de6a84101b3f41e8f",
+    "results/0014-refit/census_weights.csv": "9e18c18ee35ea3ae007f410afada0da33c8c3645d21bb4258f4013ceb83c466b",
+    "results/0014-refit/frozen_draws.csv": "44f4b06e47d9c05f58095c2158945331f1c9a9813fbe2688984f31991ebffc74",
+    "results/0014-refit/orbits.csv": "b1071b2ca3feed4829f974e7adcf484f57bacba7ca5f61bbabf32e12c6332e39",
+    "results/0014-refit/summaries.csv": "02aa0fd9d75b3e00d530c2eaeb29d055b62327bbad14aeace43b266c8ccef081",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/vertical_refit.py": "746d6264064c5ac94ec9d83d247aa6bfe170b9ebdb297ac24be40530edde0a55"
+  },
+  "output_sha256": {
+    "results/0014-refit/census_orbit_blocks.csv": "99a5e487620f93c56b69285bd12924c0078f95c5272b2af74ae6877585e4f259",
+    "results/0014-refit/census_predictions.csv": "45c083938d3d4100e119e18ca78480ceb4be9dac930d645f61a1bb8f3df61f4e",
+    "results/0014-refit/census_predictions.png": "86a37fb8df319ea15e820dfba20346916c1b607e60c52dabb0ac7d41abe05205",
+    "results/0014-refit/resampling.csv": "dc1d94d95bc1f415e2114318262a2b646c0342fe181ee1996bf657d0af5550cf",
+    "results/0014-refit/resolution.csv": "8310eb27dd3e86e0d54e21bb95309a3e6739043ca606cf103a5ee25f00c20505",
+    "results/0014-refit/stress.csv": "74476108e430e32a049412366407ad6659872875d023e15975d0f20c93233998"
+  },
+  "python": "3.14.3",
+  "seed": 260014
+}

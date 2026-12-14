@@ -1,0 +1,42 @@
+{
+  "command": "python -m experiments.0014-refit.run",
+  "commit": "66ca7bcf84fddff0b853cc2b79bb6d863a8563e0",
+  "dependencies": {
+    "llvmlite": "0.46.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.64.0",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 615.48,
+  "finished_utc": "2026-12-14T03:30:00.834789+00:00",
+  "input_and_code_sha256": {
+    "configs/0013-components.json": "211e3ba4daf9a088ed565e62d29f61653827f39d8b07df4d471310541bc3a839",
+    "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
+    "data/manifests/vertical-refit.json": "7bf3c8c659adb96105eae71a737e679590f9a0ed8208024ab6d65f0137aef043",
+    "experiments/0014-refit/fit.py": "9b0713675a2160f5b5a7bf30489fa37f598e42cde19b9f69fa58063a356ab639",
+    "experiments/0014-refit/run.py": "8b4de64ebd114a0759a892dd66f75cc17ab6d43fa39e5fb4102e5326e76e74e6",
+    "research/logs/0014-plan.md": "b8b5e4f8c2d4e74a3572f2acd54bf26aad2dc6e0d5aa0b7e010796135ba3ebee",
+    "results/0014-refit/blocks.csv": "0aacc2d5225cbc10fdda25961cd97c426d78869e1e52c2a3faf8b1135155f270",
+    "results/0014-refit/checks.csv": "510648909ad52a4e3bc216c124bc0d9335fa56631fe9010eb562b9f8b6c1f65c",
+    "results/0014-refit/diagnostics.csv": "261fc3133c460cc37c08486d762d1b93b87639dfa67330d05e5ea9b8ab00dfe3",
+    "results/0014-refit/direct.csv": "b364a793d5689df91f7d55d41780b426afc5c0d9f19f1aaab41065464df6db13",
+    "results/0014-refit/fit_manifest.json": "290db451bb22a41b9406756e713698744f37a806ee50a17accb7bf6d57831192",
+    "results/0014-refit/frozen_draws.csv": "44f4b06e47d9c05f58095c2158945331f1c9a9813fbe2688984f31991ebffc74",
+    "results/0014-refit/summaries.csv": "02aa0fd9d75b3e00d530c2eaeb29d055b62327bbad14aeace43b266c8ccef081",
+    "src/__init__.py": "87019c7b543286e83d0a439609af1b2e556ce3fff1bc6e39a16969accf7df593",
+    "src/galactic.py": "8fd16d5e8aa4bee4199a96fbfb33b59b15ed8a11939edf1cfc5484cefcb9c89a",
+    "src/mcmillan.py": "2de2fc08490e088fc41f46744ace8ca3ecaa569ad5542412af7a51a1c53d3f39",
+    "src/observation.py": "247e621514cc24758edf7603b06581a468b07de118eae78341d7ec221475679e",
+    "src/orbit.py": "e12bc7a4b5c0d122f5fbd1ff4d5b260ce91d5d0343e28008dc34ea31c255904b",
+    "src/periods.py": "033576b6814a16864777eb5df5a0b632cc08259142ecc7da95b2f40bb6359cdd",
+    "src/ranges.py": "6568fac9a53b8873ab557f2731d1dfb407698164cdd3d35da8f6caa3aa244f2c",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/tidal_components.py": "992b8c0cc81a2ba1a5d38d32b38e8be8fbd21ef208ec74d688749bd44e8c2373",
+    "src/tides.py": "0c0b633d24bffd6feb53381723bdd6c0cc82687fa37bb1df06a4d71265d3259a",
+    "src/vertical_refit.py": "746d6264064c5ac94ec9d83d247aa6bfe170b9ebdb297ac24be40530edde0a55"
+  },
+  "python": "3.14.3",
+  "seed": 260014
+}
