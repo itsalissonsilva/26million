@@ -1,0 +1,32 @@
+{
+  "seed": 260014,
+  "base": "configs/0013-components.json",
+  "sources": "data/manifests/vertical-refit.json",
+  "blocks": 4, "power": 14, "per_block": 128,
+  "fits": ["exp", "core", "sech", "sech_gas", "exp_free", "core_free", "sech_free", "sech_alt"],
+  "rounded_q": 0.2,
+  "stars": {
+    "column": [33.4, 3.0], "brown_column": 1.2,
+    "rho100": [0.040, 0.006, 0.012], "alternative": 0.037, "mismatch": 0.0015,
+    "s_kpc": [0.260, 0.693], "log_sd": [0.25, 0.30], "height_corr": 0.4,
+    "thick_fraction": [0.1, 0.4], "rd_kpc": [2.64, 0.26], "rd_limits": [1.9, 3.5]
+  },
+  "gas": {
+    "HI": [10.9, 1.6], "H2": [1.0, 0.3], "HII": [1.8, 0.1],
+    "HI_parts": [6.21, 2.51, 2.14], "part_log_sd": 0.20,
+    "layers": ["cold", "warm1", "warm2", "molecular", "ionized"],
+    "law": ["gauss", "gauss", "exp", "gauss", "exp"],
+    "width_kpc": [0.127, 0.318, 0.403, 0.105, 1.590], "width_log_sd": 0.20
+  },
+  "dynamics": {
+    "R0": [8.275, 0.0342], "omega": [30.39, 0.15], "U": [11.1, 1.244],
+    "V": [12.24, 2.055], "W": [7.25, 0.622], "streaming_sd": 4.0,
+    "bulge_rel_sd": 0.10, "rh": [10, 32], "local_halo_limits": [0.002, 0.025],
+    "slope": [-1.7, 0.1, 0.46], "slope_floor": 1.0,
+    "phi400": [301.8, 6.0, 12.0], "alternative": [312.9, 11.2, 24.0],
+    "correlation_stars_rho_phi": [[1, 0.3, 0], [0.3, 1, 0.2], [0, 0.2, 1]]
+  },
+  "checks": {"kz1100": [67.0, 3.35], "column1000": [67, 6], "rho0": [0.102, 0.010]},
+  "reference_period": 26.4611607451, "reference_amplitude_percent": 0.799113,
+  "band_myr": [26, 27]
+}
