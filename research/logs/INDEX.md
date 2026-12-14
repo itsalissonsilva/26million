@@ -1,6 +1,6 @@
 # Research log index
 
-Entries through 0012 were opened on 2026-12-12 UTC. Investigation 0013 was opened on 2026-12-14 UTC. Plans preserve the choices made before each run. Lettered entries are separately scoped follow-ups. Use the [template](TEMPLATE.md) for new work. Append dated corrections to completed records.
+Entries through 0012 were opened on 2026-12-12 UTC. Investigations 0013 and 0014 were opened on 2026-12-14 UTC. Plans preserve the choices made before each run. Lettered entries are separately scoped follow-ups. Use the [template](TEMPLATE.md) for new work. Append dated corrections to completed records.
 
 | Log | Question | Status and scope | Prior plan |
 | --- | --- | --- | --- |
@@ -21,5 +21,6 @@ Entries through 0012 were opened on 2026-12-12 UTC. Investigation 0013 was opene
 | [0011](0011-sideband.md) | Does radial motion mix with the fourth vertical harmonic? | Completed exploratory frequency and control tests | [Plan](0011-plan.md) |
 | [0012](0012-profile.md) | Does disk profile shape determine sideband amplitude? | Completed matched-field comparison | [Plan](0012-plan.md) |
 | [0013](0013-components.md) | Which masses and assumptions produce the lower sideband? | Completed six-component decomposition, correlated uncertainty propagation and smoother disks | [Plan](0013-plan.md) |
+| [0014](0014-refit.md) | Do astronomical mass and gravity measurements localize the period? | Completed joint profile fits, withheld checks and 4,096 orbit predictions. All four primary period distributions remain broad. | [Plan](0014-plan.md) · [Audit and census amendment](0014-audit-plan.md) |
 
-Next unused number is 0014. [State](../../STATE.md) · [Roadmap](../../ROADMAP.md) · [Claims](../../FINDINGS.md) · [Mechanisms](../../MECHANISMS.md)
+Next unused number is 0015. [State](../../STATE.md) · [Roadmap](../../ROADMAP.md) · [Claims](../../FINDINGS.md) · [Mechanisms](../../MECHANISMS.md)

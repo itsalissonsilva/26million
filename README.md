@@ -41,7 +41,9 @@ In the [six-component calculation](research/logs/0013-components.md), the thin s
 
 The frequency is less robust. For 512 draws from [McMillan’s joint mass and Solar motion chain](https://doi.org/10.5281/zenodo.6219842) with a separate Solar height distribution, the median period is **25.78 Myr** (5th–95th percentiles 23.95–28.18 Myr). The median amplitude is 0.609% of mean compression. Replacing the exponential stellar disks with smooth profiles weakens the line in every paired draw. The median period shifts to 24.80 Myr when preserving central density or 28.42 Myr when preserving rms height.
 
-The [comparison with astronomical measurements](results/0013-components/uncertainty.png) shows why the choice of vertical profile matters. The alternatives still need a joint fit. Phase coherence in a changing Galaxy remains unknown. [Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the mixed component modulates comet arrivals, terrestrial impacts or extinction risk remains open.
+We then [refit the vertical mass distribution](research/logs/0014-refit.md) using stellar and gas censuses, Solar motion, the rotation curve and Gaia’s phase spiral. Four profiles overlap the withheld gravity and density estimates. Their median periods range from **26.59 to 27.55 Myr**, but only **24–34%** of the weight in each model lies in 26–27 Myr. The [predicted ranges](results/0014-refit/census_predictions.png) span several million years. The reference value of 26.46 Myr is possible and remains poorly constrained.
+
+With smooth stellar layers, the median share of the sideband amplitude attributed to gas exceeds 97% in both gas models. Changing the vertical gas profile roughly doubles the median amplitude from 0.36% to 0.73% of mean compression. The cold gas distribution and the Galaxy’s radial forces both matter for the strength of the tide. Its phase coherence in a changing Galaxy remains unknown. [Single-comet calculations](research/logs/0010-comets.md) test a prescribed tide. Whether the mixed component modulates comet arrivals, terrestrial impacts or extinction risk remains open.
 
 ## Research documentation
 
@@ -60,6 +62,7 @@ The [comparison with astronomical measurements](results/0013-components/uncertai
 | [Frequency mixing](research/logs/0011-sideband.md) | The exploratory combination 4fz − fR gives 26.46 Myr in the McMillan17 reference with amplitude 0.80% of mean vertical compression. Cautun20 gives 27.31 Myr and MWPotential2014 gives 31.17. |
 | [Vertical force profiles](research/logs/0012-profile.md) | Holding midplane and integrated vertical curvature fixed, two local profiles at L = 400 pc differ roughly 48-fold in their own sideband amplitudes. The higher harmonics are sensitive to how the model represents the plane. |
 | [Mass components and uncertainty](research/logs/0013-components.md) | A weak sideband persists under profile changes. The dominant source shifts from thin stars to gas when the stellar cusp is smoothed. Only 134 of 512 native model draws give periods of 26–27 Myr. |
+| [Galactic mass refits](research/logs/0014-refit.md) | The four primary models allow a broad range of periods. Withholding the spiral constraint reduces the weight in 26–27 Myr to 15–20% in the three stellar fits. |
 
 </details>
 
@@ -81,9 +84,16 @@ python -m experiments.0012-profile.run
 python -m pip install -e ".[dynamics]"
 python -m experiments.0013-components.run
 python -m experiments.0013-components.audit
+python -m experiments.0014-refit.fit
+python -m experiments.0014-refit.census
+python -m experiments.0014-refit.run
+python -m experiments.0014-refit.audit
+python -m experiments.0014-refit.verify
 ```
 
 The [512 derived McMillan draws](data/processed/galactic/mcmillan-draws.csv) are included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [0013](research/logs/0013-components.md) for the source download, the short pilot and optional direct galpy validation.
+
+For [0014](research/logs/0014-refit.md), the published [astronomical summaries](data/manifests/vertical-refit.json) and frozen samples are included. The census step accounts for the substellar mass range of the Gaia estimate. The audit applies the resulting weights to the stored trajectories. Run the final verification command alone to check the archived calculation offline.
 
 The [gravitational field tables](data/processed/galactic/) are included. The verifier checks available inputs and reports missing local historical downloads. No raw fossil data or live network is needed for the astronomical calculations after installation. Results regenerate in place, so use a clean checkout for repeats. Runtime and revision fields change. Compare metrics and numerical errors.
 

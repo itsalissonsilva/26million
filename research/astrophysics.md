@@ -38,3 +38,15 @@ Values below are published measurements, explicit model scales or test scenarios
 ## Tests that could distinguish mechanisms
 
 A coherent crossing model predicts a series of plane passages in independently constrained potentials. A tidal hypothesis additionally predicts the time-dependent tensor and a delayed, direction-dependent comet response. An encounter-rate hypothesis instead predicts a changing distribution of kicks. A local radiation episode should have a source population, transport solution and independent tracers. A planetary beat should survive changes of the orbital initial conditions, removal of nonessential bodies and a frequency-resolution check. Only a later frozen comparison can assess whether any of these adds predictive power over a generic periodic or stochastic process.
+
+## Vertical mass constraints and the tidal spectrum · 0014
+
+At fixed cylindrical radius in an axisymmetric potential,
+$$
+K(R,z)=4\pi G\rho(R,z)-\frac{1}{R}\partial_R(R\partial_R\Phi).
+$$
+The plane-symmetric force magnitude at height $h$ is $\int_0^h K(R,z)\,dz$. The potential increment is $\int_0^h(h-z)K(R,z)\,dz$. The tide probes the local curvature itself. Two disks can therefore agree in force at 1.1 kpc and potential at 400 pc while giving different Fourier amplitudes along a much smaller vertical excursion.
+
+[McKee et al.](https://arxiv.org/pdf/1509.05334) separate atomic layers with different vertical distributions. A column estimate alone leaves their central curvatures uncertain. [Everall et al.](https://doi.org/10.1093/mnras/stac305) measure tracer heights. The scale of the mass can differ with age, remnants and selection. [Lutsenko et al.](https://doi.org/10.3847/1538-4357/adec66) illustrate that converting a volume density to its midplane value depends on the assumed shape. Predicting the 100 pc average directly avoids imposing that conversion twice. [Widmark et al.](https://doi.org/10.1051/0004-6361/202141466) provide a dynamical constraint using a disequilibrium feature. Spatial differences between their joint and local analyses motivate explicit calibration tests.
+
+[Investigation 0014](logs/0014-refit.md) fits these summaries alongside Solar motion and the large-scale rotation slope. The withheld [G-dwarf force](https://arxiv.org/pdf/1309.0809) and [K-dwarf mass column](https://arxiv.org/abs/1209.0256) involve different tracers within SEGUE. They share some survey and dynamical assumptions. Both overlap predictions from several vertical laws. Resolving mass structure over tens of parsecs and its radial variation matters for attributing weak high harmonics. A static fit cannot by itself determine the coherence time of a perturbation.
