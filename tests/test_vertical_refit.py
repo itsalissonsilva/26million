@@ -1,3 +1,5 @@
+from importlib import import_module
+
 import numpy as np
 from scipy.integrate import quad
 
@@ -54,3 +56,10 @@ def test_stratified_resampling():
     assert np.array_equal(idx, stratify(w, 100, 123))
     assert np.array_equal(np.bincount(idx), [0, 25, 0, 75])
     assert np.all(quantiles(np.array([99., 4., 7., 4.]), w) == 4.)
+
+
+def test_resolution_flags_other_lines():
+    separation = import_module("experiments.0014-refit.audit").separation
+    # 4 fz - fR equals 2 fz + 3 fR at fz = 2 fR.
+    bins = separation(np.array([.012, .011]), np.array([.006, .006]), 4000)
+    assert bins[0] < 1e-10 and bins[1] > 2
