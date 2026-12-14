@@ -1,0 +1,40 @@
+{
+  "command": "python -m experiments.0014-refit.census",
+  "commit": "0dbd4f80b4f5e3670ab8c302fa830917e953425f",
+  "dependencies": {
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 47.972216000001936,
+  "finished_utc": "2026-12-14T03:26:07.293655+00:00",
+  "input_and_code_sha256": {
+    "configs/0013-components.json": "211e3ba4daf9a088ed565e62d29f61653827f39d8b07df4d471310541bc3a839",
+    "configs/0014-refit.json": "b2fa92acde5d4f6062c1360625ff0c87520c5726158caccffd9a28b3192c72af",
+    "data/manifests/vertical-refit.json": "7bf3c8c659adb96105eae71a737e679590f9a0ed8208024ab6d65f0137aef043",
+    "experiments/0014-refit/census.py": "2b4c71a5b188b2ece46edd512c631ab97afc199b6354738fd43152297aabb720",
+    "experiments/0014-refit/fit.py": "9b0713675a2160f5b5a7bf30489fa37f598e42cde19b9f69fa58063a356ab639",
+    "research/logs/0014-audit-plan.md": "254e144bcc494cc84d36253ee85559f77c259e8ee0cd0a2fb6ba6aaac207ecb2",
+    "research/logs/0014-plan.md": "b8b5e4f8c2d4e74a3572f2acd54bf26aad2dc6e0d5aa0b7e010796135ba3ebee",
+    "results/0014-refit/blocks.csv": "0aacc2d5225cbc10fdda25961cd97c426d78869e1e52c2a3faf8b1135155f270",
+    "results/0014-refit/checks.csv": "510648909ad52a4e3bc216c124bc0d9335fa56631fe9010eb562b9f8b6c1f65c",
+    "results/0014-refit/diagnostics.csv": "261fc3133c460cc37c08486d762d1b93b87639dfa67330d05e5ea9b8ab00dfe3",
+    "results/0014-refit/direct.csv": "b364a793d5689df91f7d55d41780b426afc5c0d9f19f1aaab41065464df6db13",
+    "results/0014-refit/fit_manifest.json": "290db451bb22a41b9406756e713698744f37a806ee50a17accb7bf6d57831192",
+    "results/0014-refit/frozen_draws.csv": "44f4b06e47d9c05f58095c2158945331f1c9a9813fbe2688984f31991ebffc74",
+    "results/0014-refit/summaries.csv": "02aa0fd9d75b3e00d530c2eaeb29d055b62327bbad14aeace43b266c8ccef081",
+    "src/mcmillan.py": "2de2fc08490e088fc41f46744ace8ca3ecaa569ad5542412af7a51a1c53d3f39",
+    "src/records.py": "d9891c171bfd3fc58daeff9b7db7b43d669ce83c41fffab72addbbfc21eb972b",
+    "src/vertical_refit.py": "746d6264064c5ac94ec9d83d247aa6bfe170b9ebdb297ac24be40530edde0a55"
+  },
+  "output_sha256": {
+    "results/0014-refit/census_blocks.csv": "899fb446d661d72959ad4722bad0c32159e657d65b0aba3508d64b7fe43b8a95",
+    "results/0014-refit/census_checks.csv": "47fb1293fcdafc12d652a6ac87da29167b48eef0e2030807cd8e2900bfe997b0",
+    "results/0014-refit/census_diagnostics.csv": "444c4a07e3226cf7307b02c4a906b0d3dd2107c87447b5a25fbdab5798feb4f0",
+    "results/0014-refit/census_errors.csv": "606c9d7bc73f7f3e48e5f533b3932588619d198ccc65c9ddd07397d8b2957f6c",
+    "results/0014-refit/census_summaries.csv": "9c37cc464f987961cb8a85e49352c7b7450bcf1bd1de4d7c59dbb9b5740590fb",
+    "results/0014-refit/census_weights.csv": "9e18c18ee35ea3ae007f410afada0da33c8c3645d21bb4258f4013ceb83c466b"
+  },
+  "python": "3.14.3",
+  "seed": 260014
+}
