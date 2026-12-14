@@ -1,0 +1,7 @@
+# 0015 · Diagnostic of timing bias
+
+2026-12-14T04:17:26Z · Exploratory, after [the ensemble](https://github.com/itsalissonsilva/26million/commit/678b15c). The crossing and direct tidal phase estimates disagree substantially for the moving plane. The original estimands and verdict are frozen.
+
+Test a possible failure of the half-cycle clock. Add a slowly varying offset to a perfectly phase-stable sinusoid of the reference vertical period and amplitude (half the static reference height range). Choose the circular frequency from the reference azimuthal speed and radius, and the displacement scale from $2C^2\eta v_\phi/\nu^2$ as in the audit. Use 32 evenly spaced initial angles each for the offset and the underlying vertical motion, crossed. The unchanged radial motion cancels. Report absolute spurious phase shifts at 250 and 500 Myr in the fourth harmonic, using both plane crossings and vertical turning points. Use the stored 1 Myr cadence, linearly interpolated zeros, and centred differences for velocity. No tuning to the ensemble. These phase-grid fractions are diagnostic rather than Galactic probabilities.
+
+For the saved McMillan17 histories compare the same two proxies for vertical phase, retaining the radial extrema in both. Verify the original crossing estimate at the coarser cadence. The turning-point proxy may itself be biased, so do not promote it to a replacement estimator. Neither test identifies the phase of an isolated physical line.
